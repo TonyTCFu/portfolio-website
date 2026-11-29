@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 04:07:49",
+  "last_updated": "2026-11-29 09:00:01",
   "available_funds": [
     "ARKK",
     "ARKG",
@@ -19592,15 +19592,15 @@
             "weight_diff": -0.26
           },
           {
-            "sector": "精準農業機械",
-            "weight_today": 2.73,
-            "weight_prev": 2.63,
-            "weight_diff": 0.1
-          },
-          {
             "sector": "其他高科技創新",
             "weight_today": 54.83,
             "weight_prev": 54.73,
+            "weight_diff": 0.1
+          },
+          {
+            "sector": "精準農業機械",
+            "weight_today": 2.73,
+            "weight_prev": 2.63,
             "weight_diff": 0.1
           },
           {
