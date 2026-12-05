@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 11:11:16",
+  "last_updated": "2026-12-05 03:45:27",
   "available_funds": [
     "ARKK",
     "ARKG",
@@ -3795,16 +3795,16 @@
             "weight_diff": -0.12
           },
           {
-            "sector": "數字資產交易",
-            "weight_today": 3.06,
-            "weight_prev": 3.16,
-            "weight_diff": -0.1
-          },
-          {
             "sector": "基因技術與癌症診斷",
             "weight_today": 5.32,
             "weight_prev": 5.22,
             "weight_diff": 0.1
+          },
+          {
+            "sector": "數字資產交易",
+            "weight_today": 3.06,
+            "weight_prev": 3.16,
+            "weight_diff": -0.1
           }
         ],
         "narrative": "今日板塊權重保持相對穩定，無劇烈板塊輪動。 主要增倉標的包括 COIN, CRCL；同時對 NET, PLTR, NTLA 進行了減倉或利潤鎖定。"
@@ -23748,9 +23748,9 @@
             "weight_diff": -0.01
           },
           {
-            "sector": "晶片架構設計",
-            "weight_today": 36.3,
-            "weight_prev": 36.3,
+            "sector": "AI 藥物研發",
+            "weight_today": 3.21,
+            "weight_prev": 3.21,
             "weight_diff": 0.0
           },
           {
@@ -23760,9 +23760,9 @@
             "weight_diff": 0.0
           },
           {
-            "sector": "AI 藥物研發",
-            "weight_today": 3.21,
-            "weight_prev": 3.21,
+            "sector": "晶片架構設計",
+            "weight_today": 36.3,
+            "weight_prev": 36.3,
             "weight_diff": 0.0
           }
         ],
@@ -25626,9 +25626,9 @@
             "weight_diff": -0.1
           },
           {
-            "sector": "基因編輯與細胞治療",
-            "weight_today": 3.17,
-            "weight_prev": 3.13,
+            "sector": "基因技術與癌症診斷",
+            "weight_today": 1.91,
+            "weight_prev": 1.87,
             "weight_diff": 0.04
           }
         ],
