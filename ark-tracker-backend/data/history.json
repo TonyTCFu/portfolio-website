@@ -17421,6 +17421,236 @@
         "value": 10397899.94,
         "weight": 0.19
       }
+    },
+    "2026-12-08": {
+      "TSLA": {
+        "company": "TESLA INC",
+        "shares": 1695170,
+        "value": 624025980.4,
+        "weight": 11.97
+      },
+      "SPCX": {
+        "company": "SPACE EXPLORATION TECHN-CL A",
+        "shares": 3597058,
+        "value": 461142835.6,
+        "weight": 8.85
+      },
+      "TEM": {
+        "company": "TEMPUS AI INC-CL A",
+        "shares": 4603656,
+        "value": 282756551.52,
+        "weight": 5.42
+      },
+      "CRCL": {
+        "company": "CIRCLE INTERNET GROUP INC",
+        "shares": 4099624,
+        "value": 186819865.68,
+        "weight": 3.58
+      },
+      "TWST": {
+        "company": "TWIST BIOSCIENCE CORP",
+        "shares": 1605221,
+        "value": 174599888.17,
+        "weight": 3.35
+      },
+      "COIN": {
+        "company": "COINBASE GLOBAL INC -CLASS A",
+        "shares": 1742596,
+        "value": 171732835.8,
+        "weight": 3.29
+      },
+      "SHOP": {
+        "company": "SHOPIFY INC - CLASS A",
+        "shares": 1126823,
+        "value": 165665517.46,
+        "weight": 3.18
+      },
+      "XYZ": {
+        "company": "BLOCK INC",
+        "shares": 1925749,
+        "value": 149958074.63,
+        "weight": 2.88
+      },
+      "PLTR": {
+        "company": "PALANTIR TECHNOLOGIES INC-A",
+        "shares": 803377,
+        "value": 142647620.12,
+        "weight": 2.74
+      },
+      "CRSP": {
+        "company": "CRISPR THERAPEUTICS AG",
+        "shares": 3029693,
+        "value": 139729441.16,
+        "weight": 2.68
+      },
+      "HOOD": {
+        "company": "ROBINHOOD MARKETS INC - A",
+        "shares": 1990463,
+        "value": 137521088.67,
+        "weight": 2.64
+      },
+      "TXG": {
+        "company": "10X GENOMICS INC-CLASS A",
+        "shares": 2247156,
+        "value": 134087798.52,
+        "weight": 2.57
+      },
+      "NTLA": {
+        "company": "INTELLIA THERAPEUTICS INC",
+        "shares": 12288118,
+        "value": 132957436.76,
+        "weight": 2.55
+      },
+      "AMZN": {
+        "company": "AMAZON.COM INC",
+        "shares": 510814,
+        "value": 130390381.64,
+        "weight": 2.5
+      },
+      "CBRS": {
+        "company": "CEREBRAS SYSTEMS INC - A",
+        "shares": 1297592,
+        "value": 127527341.76,
+        "weight": 2.45
+      },
+      "CRWV": {
+        "company": "COREWEAVE INC-CL A",
+        "shares": 2794418,
+        "value": 126391526.14,
+        "weight": 2.42
+      },
+      "AMD": {
+        "company": "ADVANCED MICRO DEVICES",
+        "shares": 289088,
+        "value": 123929134.72,
+        "weight": 2.38
+      },
+      "META": {
+        "company": "META PLATFORMS INC-CLASS A",
+        "shares": 178942,
+        "value": 116419665.2,
+        "weight": 2.23
+      },
+      "NVDA": {
+        "company": "NVIDIA CORP",
+        "shares": 859365,
+        "value": 112465097.55,
+        "weight": 2.16
+      },
+      "BEAM": {
+        "company": "BEAM THERAPEUTICS INC",
+        "shares": 3551438,
+        "value": 97664545.0,
+        "weight": 1.87
+      },
+      "RKLB": {
+        "company": "ROCKET LAB CORP",
+        "shares": 1630155,
+        "value": 88827145.95,
+        "weight": 1.7
+      },
+      "GOOG": {
+        "company": "ALPHABET INC-CL C",
+        "shares": 238964,
+        "value": 67860996.72,
+        "weight": 1.3
+      },
+      "WGS": {
+        "company": "GENEDX HOLDINGS CORP",
+        "shares": 1036211,
+        "value": 67332990.78,
+        "weight": 1.29
+      },
+      "BLSH": {
+        "company": "BULLISH",
+        "shares": 3352623,
+        "value": 66985407.54,
+        "weight": 1.28
+      },
+      "NET": {
+        "company": "CLOUDFLARE INC - CLASS A",
+        "shares": 176131,
+        "value": 63812261.3,
+        "weight": 1.22
+      },
+      "BWXT": {
+        "company": "BWX TECHNOLOGIES INC",
+        "shares": 480253,
+        "value": 62235986.27,
+        "weight": 1.19
+      },
+      "NTRA": {
+        "company": "NATERA INC",
+        "shares": 202747,
+        "value": 61570208.96,
+        "weight": 1.18
+      },
+      "BMNR": {
+        "company": "BITMINE IMMERSION TECHNOLOGI",
+        "shares": 4957131,
+        "value": 58642859.73,
+        "weight": 1.12
+      },
+      "KTOS": {
+        "company": "KRATOS DEFENSE & SECURITY",
+        "shares": 1829683,
+        "value": 54268397.78,
+        "weight": 1.04
+      },
+      "RXRX": {
+        "company": "RECURSION PHARMACEUTICALS-A",
+        "shares": 17483506,
+        "value": 54373703.66,
+        "weight": 1.04
+      },
+      "VCYT": {
+        "company": "VERACYTE INC",
+        "shares": 1805111,
+        "value": 53268825.61,
+        "weight": 1.02
+      },
+      "ACHR": {
+        "company": "ARCHER AVIATION INC-A",
+        "shares": 16548117,
+        "value": 52623012.06,
+        "weight": 1.01
+      },
+      "ARKY": {
+        "company": "ARK ACTIVE AUTOCALL INC ETF",
+        "shares": 2880466,
+        "value": 52078825.28,
+        "weight": 1.0
+      },
+      "TSM": {
+        "company": "TAIWAN SEMICONDUCTOR-SP ADR",
+        "shares": 147426,
+        "value": 50242780.8,
+        "weight": 0.96
+      },
+      "XE": {
+        "company": "X-ENERGY INC",
+        "shares": 4663289,
+        "value": 34554971.49,
+        "weight": 0.66
+      },
+      "SOFI": {
+        "company": "SOFI TECHNOLOGIES INC",
+        "shares": 2469506,
+        "value": 31338031.14,
+        "weight": 0.6
+      },
+      "PACB": {
+        "company": "PACIFIC BIOSCIENCES OF CALIF",
+        "shares": 7300296,
+        "value": 11899482.48,
+        "weight": 0.23
+      },
+      "CERS": {
+        "company": "CERUS CORP",
+        "shares": 4453627,
+        "value": 10198805.83,
+        "weight": 0.2
+      }
     }
   },
   "ARKG": {
@@ -30926,6 +31156,206 @@
         "shares": 6517870,
         "value": 6974120.9,
         "weight": 0.39
+      }
+    },
+    "2026-12-08": {
+      "TEM": {
+        "company": "TEMPUS AI INC-CL A",
+        "shares": 2334318,
+        "value": 143373811.56,
+        "weight": 8.34
+      },
+      "TWST": {
+        "company": "TWIST BIOSCIENCE CORP",
+        "shares": 1218883,
+        "value": 132577903.91,
+        "weight": 7.71
+      },
+      "TXG": {
+        "company": "10X GENOMICS INC-CLASS A",
+        "shares": 2127378,
+        "value": 126940645.26,
+        "weight": 7.38
+      },
+      "ABSI": {
+        "company": "ABSCI CORP",
+        "shares": 9219486,
+        "value": 100031423.1,
+        "weight": 5.82
+      },
+      "CRSP": {
+        "company": "CRISPR THERAPEUTICS AG",
+        "shares": 2118671,
+        "value": 97713106.52,
+        "weight": 5.68
+      },
+      "GH": {
+        "company": "GUARDANT HEALTH INC",
+        "shares": 521047,
+        "value": 84550296.69,
+        "weight": 4.92
+      },
+      "LLY": {
+        "company": "ELI LILLY & CO",
+        "shares": 53683,
+        "value": 76688312.82,
+        "weight": 4.46
+      },
+      "ILMN": {
+        "company": "ILLUMINA INC",
+        "shares": 359720,
+        "value": 76350570.0,
+        "weight": 4.44
+      },
+      "NTRA": {
+        "company": "NATERA INC",
+        "shares": 243126,
+        "value": 73832503.68,
+        "weight": 4.29
+      },
+      "BEAM": {
+        "company": "BEAM THERAPEUTICS INC",
+        "shares": 2577723,
+        "value": 70887382.5,
+        "weight": 4.12
+      },
+      "CDNA": {
+        "company": "CAREDX INC",
+        "shares": 707467,
+        "value": 60530876.52,
+        "weight": 3.52
+      },
+      "SDGR": {
+        "company": "SCHRODINGER INC",
+        "shares": 2083194,
+        "value": 51059084.94,
+        "weight": 2.97
+      },
+      "CMPS": {
+        "company": "COMPASS PATHWAYS PLC",
+        "shares": 5061503,
+        "value": 48792888.92,
+        "weight": 2.84
+      },
+      "ADPT": {
+        "company": "ADAPTIVE BIOTECHNOLOGIES",
+        "shares": 1505975,
+        "value": 47664108.75,
+        "weight": 2.77
+      },
+      "VCYT": {
+        "company": "VERACYTE INC",
+        "shares": 1589471,
+        "value": 46905289.21,
+        "weight": 2.73
+      },
+      "RXRX": {
+        "company": "RECURSION PHARMACEUTICALS-A",
+        "shares": 13319495,
+        "value": 41423629.45,
+        "weight": 2.41
+      },
+      "PRME": {
+        "company": "PRIME MEDICINE INC",
+        "shares": 8666714,
+        "value": 39693550.12,
+        "weight": 2.31
+      },
+      "NRIX": {
+        "company": "NURIX THERAPEUTICS INC",
+        "shares": 2393019,
+        "value": 35775634.05,
+        "weight": 2.08
+      },
+      "WGS": {
+        "company": "GENEDX HOLDINGS CORP",
+        "shares": 527563,
+        "value": 34281043.74,
+        "weight": 1.99
+      },
+      "ALMR": {
+        "company": "ALAMAR BIOSCIENCES INC",
+        "shares": 1035734,
+        "value": 32625621.0,
+        "weight": 1.9
+      },
+      "NTLA": {
+        "company": "INTELLIA THERAPEUTICS INC",
+        "shares": 2777445,
+        "value": 30051954.9,
+        "weight": 1.75
+      },
+      "IAM": {
+        "company": "IAMBIC THERAPEUTICS INC",
+        "shares": 1499074,
+        "value": 28722257.84,
+        "weight": 1.67
+      },
+      "BFLY": {
+        "company": "BUTTERFLY NETWORK INC",
+        "shares": 4552102,
+        "value": 26948443.84,
+        "weight": 1.57
+      },
+      "ARCT UQ": {
+        "company": "ARCTURUS THERAPEUTICS HOLDIN",
+        "shares": 2798251,
+        "value": 25464084.1,
+        "weight": 1.48
+      },
+      "IONS": {
+        "company": "IONIS PHARMACEUTICALS INC",
+        "shares": 809018,
+        "value": 23963113.16,
+        "weight": 1.39
+      },
+      "SCTX": {
+        "company": "SCRIBE THERAPEUTICS INC",
+        "shares": 1379184,
+        "value": 18949988.16,
+        "weight": 1.1
+      },
+      "GENB": {
+        "company": "GENERATE BIOMEDICINES INC",
+        "shares": 1458301,
+        "value": 18491256.68,
+        "weight": 1.08
+      },
+      "MASS": {
+        "company": "908 DEVICES INC",
+        "shares": 1817975,
+        "value": 18452446.25,
+        "weight": 1.07
+      },
+      "PACB": {
+        "company": "PACIFIC BIOSCIENCES OF CALIF",
+        "shares": 11180839,
+        "value": 18224767.57,
+        "weight": 1.06
+      },
+      "KYMR": {
+        "company": "KYMERA THERAPEUTICS INC",
+        "shares": 109166,
+        "value": 18029856.56,
+        "weight": 1.05
+      },
+      "CERS": {
+        "company": "CERUS CORP",
+        "shares": 7406446,
+        "value": 16960761.34,
+        "weight": 0.99
+      },
+      "FRNM": {
+        "company": "FREENOME INC",
+        "shares": 1587583,
+        "value": 14399377.81,
+        "weight": 0.84
+      },
+      "QSI": {
+        "company": "QUANTUM-SI INC",
+        "shares": 6450854,
+        "value": 6837905.24,
+        "weight": 0.4
       }
     }
   },
@@ -56115,6 +56545,218 @@
         "value": 9474943.92,
         "weight": 0.6
       }
+    },
+    "2026-12-08": {
+      "TSLA": {
+        "company": "TESLA INC",
+        "shares": 549540,
+        "value": 202296664.8,
+        "weight": 13.45
+      },
+      "SPCX": {
+        "company": "SPACE EXPLORATION TECHN-CL A",
+        "shares": 1170810,
+        "value": 150097842.0,
+        "weight": 9.98
+      },
+      "KTOS": {
+        "company": "KRATOS DEFENSE & SECURITY",
+        "shares": 2453306,
+        "value": 72765055.96,
+        "weight": 4.84
+      },
+      "RKLB": {
+        "company": "ROCKET LAB CORP",
+        "shares": 1285023,
+        "value": 70020903.27,
+        "weight": 4.66
+      },
+      "GOOG": {
+        "company": "ALPHABET INC-CL C",
+        "shares": 226826,
+        "value": 64414047.48,
+        "weight": 4.28
+      },
+      "PLTR": {
+        "company": "PALANTIR TECHNOLOGIES INC-A",
+        "shares": 355234,
+        "value": 63075349.04,
+        "weight": 4.19
+      },
+      "NVDA": {
+        "company": "NVIDIA CORP",
+        "shares": 480029,
+        "value": 62821395.23,
+        "weight": 4.18
+      },
+      "AMZN": {
+        "company": "AMAZON.COM INC",
+        "shares": 238646,
+        "value": 60916777.96,
+        "weight": 4.05
+      },
+      "LHX": {
+        "company": "L3HARRIS TECHNOLOGIES INC",
+        "shares": 210786,
+        "value": 55679121.9,
+        "weight": 3.7
+      },
+      "TER": {
+        "company": "TERADYNE INC",
+        "shares": 227339,
+        "value": 50426063.59,
+        "weight": 3.35
+      },
+      "AVAV": {
+        "company": "AEROVIRONMENT INC",
+        "shares": 465397,
+        "value": 46348887.23,
+        "weight": 3.08
+      },
+      "DE": {
+        "company": "DEERE & CO",
+        "shares": 62578,
+        "value": 41377825.16,
+        "weight": 2.75
+      },
+      "TSM": {
+        "company": "TAIWAN SEMICONDUCTOR-SP ADR",
+        "shares": 119392,
+        "value": 40688793.6,
+        "weight": 2.71
+      },
+      "ACHR": {
+        "company": "ARCHER AVIATION INC-A",
+        "shares": 12673831,
+        "value": 40302782.58,
+        "weight": 2.68
+      },
+      "AMD": {
+        "company": "ADVANCED MICRO DEVICES",
+        "shares": 89367,
+        "value": 38310739.23,
+        "weight": 2.55
+      },
+      "TRMB": {
+        "company": "TRIMBLE INC",
+        "shares": 651435,
+        "value": 35711666.7,
+        "weight": 2.37
+      },
+      "SYM UQ": {
+        "company": "SYMBOTIC INC",
+        "shares": 848713,
+        "value": 31359945.35,
+        "weight": 2.08
+      },
+      "LUNR": {
+        "company": "INTUITIVE MACHINES INC",
+        "shares": 3143803,
+        "value": 31029335.61,
+        "weight": 2.06
+      },
+      "ISRG": {
+        "company": "INTUITIVE SURGICAL INC",
+        "shares": 70458,
+        "value": 29545153.14,
+        "weight": 1.96
+      },
+      "KMTUY": {
+        "company": "KOMATSU LTD -SPONS ADR",
+        "shares": 763357,
+        "value": 28679322.49,
+        "weight": 1.91
+      },
+      "AVGO": {
+        "company": "BROADCOM INC",
+        "shares": 85161,
+        "value": 26418645.42,
+        "weight": 1.76
+      },
+      "DASH": {
+        "company": "DOORDASH INC - A",
+        "shares": 144830,
+        "value": 26154849.7,
+        "weight": 1.74
+      },
+      "BWXT": {
+        "company": "BWX TECHNOLOGIES INC",
+        "shares": 196973,
+        "value": 25525731.07,
+        "weight": 1.7
+      },
+      "CCJ": {
+        "company": "CAMECO CORP",
+        "shares": 333417,
+        "value": 21682107.51,
+        "weight": 1.44
+      },
+      "AUR": {
+        "company": "AURORA INNOVATION INC",
+        "shares": 5456724,
+        "value": 20517282.24,
+        "weight": 1.36
+      },
+      "JOBY": {
+        "company": "JOBY AVIATION INC",
+        "shares": 5452941,
+        "value": 19794175.83,
+        "weight": 1.32
+      },
+      "CAT": {
+        "company": "CATERPILLAR INC",
+        "shares": 31315,
+        "value": 17651952.35,
+        "weight": 1.17
+      },
+      "ESLT": {
+        "company": "ELBIT SYSTEMS LTD",
+        "shares": 21856,
+        "value": 15741346.88,
+        "weight": 1.05
+      },
+      "XE": {
+        "company": "X-ENERGY INC",
+        "shares": 1698875,
+        "value": 12588663.75,
+        "weight": 0.84
+      },
+      "WRD": {
+        "company": "WERIDE INC-ADR",
+        "shares": 3872824,
+        "value": 12354308.56,
+        "weight": 0.82
+      },
+      "BIDU": {
+        "company": "BAIDU INC - SPON ADR",
+        "shares": 191380,
+        "value": 12213871.6,
+        "weight": 0.81
+      },
+      "SNPS": {
+        "company": "SYNOPSYS INC",
+        "shares": 30388,
+        "value": 12152161.2,
+        "weight": 0.81
+      },
+      "OKLO": {
+        "company": "OKLO INC",
+        "shares": 620568,
+        "value": 11492919.36,
+        "weight": 0.76
+      },
+      "KDK": {
+        "company": "KODIAK AI INC",
+        "shares": 8402288,
+        "value": 10838951.52,
+        "weight": 0.72
+      },
+      "PONY": {
+        "company": "PONY AI INC",
+        "shares": 3036841,
+        "value": 9080154.59,
+        "weight": 0.6
+      }
     }
   },
   "ARKX": {
@@ -60695,6 +61337,38 @@
         "value": 297601069.32,
         "weight": 36.25
       }
+    },
+    "2026-12-08": {
+      "TEM": {
+        "company": "Tempus AI Inc",
+        "shares": 7765995,
+        "value": 476987412.9,
+        "weight": 58.95
+      },
+      "RXRX": {
+        "company": "Recursion Pharmaceuticals",
+        "shares": 7706310,
+        "value": 23966624.1,
+        "weight": 2.96
+      },
+      "NNOX": {
+        "company": "Nano-X Imaging Ltd",
+        "shares": 59612,
+        "value": 566104.59,
+        "weight": 0.07
+      },
+      "SOUN": {
+        "company": "SoundHound AI Inc",
+        "shares": 1730883,
+        "value": 8073347.17,
+        "weight": 1.0
+      },
+      "ARM": {
+        "company": "Arm Holdings plc",
+        "shares": 1960777,
+        "value": 299500050.78,
+        "weight": 37.02
+      }
     }
   },
   "IDNA": {
@@ -60759,13 +61433,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 67763076.04,
-        "weight": 15.85
+        "weight": 15.82
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 62237489.17,
-        "weight": 14.56
+        "weight": 14.53
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -60777,37 +61451,37 @@
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 29633090.1,
-        "weight": 6.93
+        "weight": 6.92
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 55292824.27,
-        "weight": 12.94
+        "weight": 12.91
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 16101998.71,
-        "weight": 3.77
+        "weight": 3.76
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13807189.93,
-        "weight": 3.23
+        "value": 14207217.36,
+        "weight": 3.32
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91304074.56,
-        "weight": 21.36
+        "value": 91279786.01,
+        "weight": 21.3
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 77290057.97,
-        "weight": 18.08
+        "value": 77937674.43,
+        "weight": 18.19
       }
     },
     "2026-06-17": {
@@ -60815,55 +61489,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 69696711.29,
-        "weight": 16.22
+        "weight": 16.33
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 61897967.34,
-        "weight": 14.41
+        "weight": 14.5
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 13601710.03,
-        "weight": 3.17
+        "weight": 3.19
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 29447560.16,
-        "weight": 6.86
+        "weight": 6.9
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 54817013.24,
-        "weight": 12.76
+        "weight": 12.84
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 16080051.33,
-        "weight": 3.74
+        "weight": 3.77
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14011553.47,
-        "weight": 3.26
+        "value": 14165837.96,
+        "weight": 3.32
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91584795.47,
-        "weight": 21.32
+        "value": 90277292.7,
+        "weight": 21.15
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 78434991.86,
-        "weight": 18.26
+        "value": 76907927.41,
+        "weight": 18.02
       }
     },
     "2026-06-18": {
@@ -60871,13 +61545,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 68214639.06,
-        "weight": 16.09
+        "weight": 16.07
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 60582961.94,
-        "weight": 14.29
+        "weight": 14.27
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -60889,13 +61563,13 @@
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 29908176.33,
-        "weight": 7.06
+        "weight": 7.05
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 54136520.56,
-        "weight": 12.77
+        "weight": 12.76
       },
       "SDGR": {
         "company": "Schrodinger Inc",
@@ -60906,20 +61580,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13970743.94,
-        "weight": 3.3
+        "value": 14075842.93,
+        "weight": 3.32
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 90578952.35,
-        "weight": 21.37
+        "value": 90360594.0,
+        "weight": 21.29
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 77398674.06,
-        "weight": 18.26
+        "value": 78029721.91,
+        "weight": 18.39
       }
     },
     "2026-06-19": {
@@ -60927,55 +61601,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 66733700.63,
-        "weight": 15.68
+        "weight": 15.71
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 61418485.3,
-        "weight": 14.43
+        "weight": 14.46
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 13589848.88,
-        "weight": 3.19
+        "weight": 3.2
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 29736494.87,
-        "weight": 6.98
+        "weight": 7.0
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 55325324.61,
-        "weight": 13.0
+        "weight": 13.02
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 15844920.9,
-        "weight": 3.72
+        "weight": 3.73
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13881988.34,
-        "weight": 3.26
+        "value": 13990216.7,
+        "weight": 3.29
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 90662532.0,
-        "weight": 21.3
+        "value": 89642751.82,
+        "weight": 21.1
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 78527626.69,
-        "weight": 18.45
+        "value": 78552296.13,
+        "weight": 18.49
       }
     },
     "2026-06-22": {
@@ -60983,55 +61657,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 67014359.48,
-        "weight": 15.78
+        "weight": 15.83
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 62069524.69,
-        "weight": 14.61
+        "weight": 14.66
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 13393297.71,
-        "weight": 3.15
+        "weight": 3.16
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 28948641.63,
-        "weight": 6.82
+        "weight": 6.84
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 54601828.81,
-        "weight": 12.86
+        "weight": 12.9
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 15930170.92,
-        "weight": 3.75
+        "weight": 3.76
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13797541.37,
-        "weight": 3.25
+        "value": 13943385.59,
+        "weight": 3.29
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 89942291.17,
-        "weight": 21.18
+        "value": 89799772.56,
+        "weight": 21.21
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 79053535.44,
-        "weight": 18.61
+        "value": 77730841.41,
+        "weight": 18.36
       }
     },
     "2026-06-23": {
@@ -61039,55 +61713,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 65964894.77,
-        "weight": 15.51
+        "weight": 15.46
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 63039441.09,
-        "weight": 14.82
+        "weight": 14.77
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 13660291.22,
-        "weight": 3.21
+        "weight": 3.2
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 29602616.91,
-        "weight": 6.96
+        "weight": 6.94
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 55169324.02,
-        "weight": 12.97
+        "weight": 12.93
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 15917527.99,
-        "weight": 3.74
+        "weight": 3.73
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13751355.23,
-        "weight": 3.23
+        "value": 14091155.9,
+        "weight": 3.3
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 90099836.59,
-        "weight": 21.18
+        "value": 90929537.45,
+        "weight": 21.31
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 78226839.04,
-        "weight": 18.39
+        "value": 78325745.01,
+        "weight": 18.36
       }
     },
     "2026-06-24": {
@@ -61095,55 +61769,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 67035497.65,
-        "weight": 15.65
+        "weight": 15.72
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 62394256.53,
-        "weight": 14.56
+        "weight": 14.63
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 13752172.92,
-        "weight": 3.21
+        "weight": 3.22
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 29954223.33,
-        "weight": 6.99
+        "weight": 7.02
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 55744587.15,
-        "weight": 13.01
+        "weight": 13.07
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 15605089.36,
-        "weight": 3.64
+        "weight": 3.66
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13897090.42,
-        "weight": 3.24
+        "value": 14275340.58,
+        "weight": 3.35
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91233376.56,
-        "weight": 21.29
+        "value": 90472715.77,
+        "weight": 21.21
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 78825538.7,
-        "weight": 18.4
+        "value": 77227039.88,
+        "weight": 18.11
       }
     },
     "2026-06-25": {
@@ -61151,19 +61825,19 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 66771367.41,
-        "weight": 15.7
+        "weight": 15.68
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 62115437.99,
-        "weight": 14.6
+        "weight": 14.59
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 13422284.46,
-        "weight": 3.16
+        "weight": 3.15
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
@@ -61175,7 +61849,7 @@
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 54653145.58,
-        "weight": 12.85
+        "weight": 12.84
       },
       "SDGR": {
         "company": "Schrodinger Inc",
@@ -61186,20 +61860,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14078738.48,
-        "weight": 3.31
+        "value": 14191789.89,
+        "weight": 3.33
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 90775028.42,
-        "weight": 21.34
+        "value": 91552470.22,
+        "weight": 21.5
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 77719822.78,
-        "weight": 18.27
+        "value": 77156225.17,
+        "weight": 18.12
       }
     },
     "2026-06-26": {
@@ -61207,55 +61881,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 68683944.23,
-        "weight": 16.14
+        "weight": 16.23
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 60804461.5,
-        "weight": 14.29
+        "weight": 14.37
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 13277453.7,
-        "weight": 3.12
+        "weight": 3.14
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 30681995.05,
-        "weight": 7.21
+        "weight": 7.25
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 53069263.92,
-        "weight": 12.47
+        "weight": 12.54
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 15578435.93,
-        "weight": 3.66
+        "weight": 3.68
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13996338.46,
-        "weight": 3.29
+        "value": 14064228.79,
+        "weight": 3.32
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91858390.85,
-        "weight": 21.58
+        "value": 90594406.06,
+        "weight": 21.41
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 77648556.2,
-        "weight": 18.24
+        "value": 76379053.49,
+        "weight": 18.05
       }
     },
     "2026-06-29": {
@@ -61263,55 +61937,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 68650000.0,
-        "weight": 16.2
+        "weight": 16.15
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 61754000.0,
-        "weight": 14.58
+        "weight": 14.53
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 13376000.0,
-        "weight": 3.16
+        "weight": 3.15
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 30024000.0,
-        "weight": 7.09
+        "weight": 7.06
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 52215000.0,
-        "weight": 12.32
+        "weight": 12.28
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 16017000.0,
-        "weight": 3.78
+        "weight": 3.77
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13870534.15,
-        "weight": 3.27
+        "value": 14038504.33,
+        "weight": 3.3
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 90897125.34,
-        "weight": 21.45
+        "value": 91751468.89,
+        "weight": 21.58
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 76866425.42,
-        "weight": 18.14
+        "value": 77258703.11,
+        "weight": 18.17
       }
     },
     "2026-07-02": {
@@ -61319,13 +61993,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 69525000.0,
-        "weight": 16.1
+        "weight": 16.12
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 67760000.0,
-        "weight": 15.7
+        "weight": 15.71
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -61337,13 +62011,13 @@
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 31032000.0,
-        "weight": 7.19
+        "weight": 7.2
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 50220000.0,
-        "weight": 11.63
+        "weight": 11.65
       },
       "SDGR": {
         "company": "Schrodinger Inc",
@@ -61354,20 +62028,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13845163.97,
-        "weight": 3.21
+        "value": 14147056.62,
+        "weight": 3.28
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 92058054.47,
-        "weight": 21.32
+        "value": 92456444.75,
+        "weight": 21.44
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 77751688.04,
-        "weight": 18.01
+        "value": 76542191.85,
+        "weight": 17.75
       }
     },
     "2026-07-06": {
@@ -61375,55 +62049,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 75100000.0,
-        "weight": 17.09
+        "weight": 17.14
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 66297000.0,
-        "weight": 15.09
+        "weight": 15.13
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 14440000.0,
-        "weight": 3.29
+        "weight": 3.3
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 31608000.0,
-        "weight": 7.19
+        "weight": 7.21
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 52185000.0,
-        "weight": 11.88
+        "weight": 11.91
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 16036000.0,
-        "weight": 3.65
+        "weight": 3.66
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13952221.27,
-        "weight": 3.18
+        "value": 14264839.33,
+        "weight": 3.26
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 92765385.99,
-        "weight": 21.11
+        "value": 91690955.3,
+        "weight": 20.92
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 77030604.76,
-        "weight": 17.53
+        "value": 76601169.85,
+        "weight": 17.48
       }
     },
     "2026-07-07": {
@@ -61431,55 +62105,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 77362500.0,
-        "weight": 17.44
+        "weight": 17.46
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 66770000.0,
-        "weight": 15.05
+        "weight": 15.07
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 15048000.0,
-        "weight": 3.39
+        "weight": 3.4
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 32112000.0,
-        "weight": 7.24
+        "weight": 7.25
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 52980000.0,
-        "weight": 11.94
+        "weight": 11.96
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 16150000.0,
-        "weight": 3.64
+        "weight": 3.65
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14068381.85,
+        "value": 14065196.01,
         "weight": 3.17
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91997338.67,
-        "weight": 20.74
+        "value": 92770316.81,
+        "weight": 20.94
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 77089959.09,
-        "weight": 17.38
+        "value": 75747391.19,
+        "weight": 17.1
       }
     },
     "2026-07-09": {
@@ -61487,7 +62161,7 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 74000000.0,
-        "weight": 17.0
+        "weight": 16.99
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -61511,7 +62185,7 @@
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 55320000.0,
-        "weight": 12.71
+        "weight": 12.7
       },
       "SDGR": {
         "company": "Schrodinger Inc",
@@ -61522,20 +62196,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13871488.05,
-        "weight": 3.19
+        "value": 14104294.31,
+        "weight": 3.24
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 93080306.85,
-        "weight": 21.39
+        "value": 93221783.73,
+        "weight": 21.41
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 76230732.5,
-        "weight": 17.51
+        "value": 76074545.02,
+        "weight": 17.47
       }
     },
     "2026-07-13": {
@@ -61543,13 +62217,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 66687500.0,
-        "weight": 15.93
+        "weight": 15.94
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 64053000.0,
-        "weight": 15.3
+        "weight": 15.31
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -61561,13 +62235,13 @@
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 25587000.0,
-        "weight": 6.11
+        "weight": 6.12
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 49020000.0,
-        "weight": 11.71
+        "weight": 11.72
       },
       "SDGR": {
         "company": "Schrodinger Inc",
@@ -61578,20 +62252,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13910047.88,
-        "weight": 3.32
+        "value": 14181434.91,
+        "weight": 3.39
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 93533282.33,
-        "weight": 22.35
+        "value": 92856300.83,
+        "weight": 22.2
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 76559973.89,
-        "weight": 18.29
+        "value": 76741548.96,
+        "weight": 18.35
       }
     },
     "2026-07-15": {
@@ -61599,13 +62273,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 63075000.0,
-        "weight": 15.37
+        "weight": 15.34
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 64537000.0,
-        "weight": 15.73
+        "weight": 15.69
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -61617,13 +62291,13 @@
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 23940000.0,
-        "weight": 5.83
+        "weight": 5.82
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 46335000.0,
-        "weight": 11.29
+        "weight": 11.27
       },
       "SDGR": {
         "company": "Schrodinger Inc",
@@ -61634,20 +62308,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13986126.1,
-        "weight": 3.41
+        "value": 14367975.42,
+        "weight": 3.49
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 93166578.18,
-        "weight": 22.71
+        "value": 93182478.24,
+        "weight": 22.66
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 77231233.96,
-        "weight": 18.82
+        "value": 77845846.83,
+        "weight": 18.93
       }
     },
     "2026-07-16": {
@@ -61655,55 +62329,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 64212500.0,
-        "weight": 15.62
+        "weight": 15.67
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 62975000.0,
-        "weight": 15.32
+        "weight": 15.37
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 12578000.0,
-        "weight": 3.06
+        "weight": 3.07
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 23472000.0,
-        "weight": 5.71
+        "weight": 5.73
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 46260000.0,
-        "weight": 11.26
+        "weight": 11.29
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 15456500.0,
-        "weight": 3.76
+        "weight": 3.77
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14170097.54,
-        "weight": 3.45
+        "value": 14518771.26,
+        "weight": 3.54
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 93493845.5,
-        "weight": 22.75
+        "value": 91939983.81,
+        "weight": 22.44
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 78342578.31,
-        "weight": 19.06
+        "value": 78246702.73,
+        "weight": 19.1
       }
     },
     "2026-07-17": {
@@ -61711,55 +62385,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 60712500.0,
-        "weight": 15.36
+        "weight": 15.39
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 58949000.0,
-        "weight": 14.92
+        "weight": 14.94
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 11476000.0,
-        "weight": 2.9
+        "weight": 2.91
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 21348000.0,
-        "weight": 5.4
+        "weight": 5.41
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 42585000.0,
-        "weight": 10.78
+        "weight": 10.79
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 14820000.0,
-        "weight": 3.75
+        "weight": 3.76
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14318816.6,
-        "weight": 3.62
+        "value": 14340833.88,
+        "weight": 3.63
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 92247199.31,
-        "weight": 23.34
+        "value": 92384784.78,
+        "weight": 23.41
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 78745992.06,
-        "weight": 19.93
+        "value": 77944616.0,
+        "weight": 19.75
       }
     },
     "2026-08-13": {
@@ -61767,13 +62441,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 67487500.0,
-        "weight": 16.67
+        "weight": 16.7
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 60071000.0,
-        "weight": 14.84
+        "weight": 14.86
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -61791,31 +62465,31 @@
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 40065000.0,
-        "weight": 9.9
+        "weight": 9.91
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 17698500.0,
-        "weight": 4.37
+        "weight": 4.38
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14143329.8,
-        "weight": 3.49
+        "value": 14493335.28,
+        "weight": 3.59
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 92693486.57,
-        "weight": 22.89
+        "value": 91122907.35,
+        "weight": 22.54
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 78441977.72,
-        "weight": 19.37
+        "value": 78988672.84,
+        "weight": 19.54
       }
     },
     "2026-08-14": {
@@ -61823,55 +62497,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 67487500.0,
-        "weight": 16.72
+        "weight": 16.86
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 59719000.0,
-        "weight": 14.8
+        "weight": 14.91
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 12578000.0,
-        "weight": 3.12
+        "weight": 3.14
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 21294000.0,
-        "weight": 5.28
+        "weight": 5.32
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 39765000.0,
-        "weight": 9.85
+        "weight": 9.93
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 17537000.0,
-        "weight": 4.35
+        "weight": 4.38
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14293730.93,
-        "weight": 3.54
+        "value": 14294837.67,
+        "weight": 3.57
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91427392.6,
-        "weight": 22.65
+        "value": 89911060.77,
+        "weight": 22.46
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 79492696.65,
-        "weight": 19.7
+        "value": 77809976.2,
+        "weight": 19.43
       }
     },
     "2026-08-17": {
@@ -61879,54 +62553,54 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 66937500.0,
-        "weight": 16.85
+        "weight": 16.8
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 57310000.0,
-        "weight": 14.43
+        "weight": 14.38
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 12008000.0,
-        "weight": 3.02
+        "weight": 3.01
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 21438000.0,
-        "weight": 5.4
+        "weight": 5.38
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 40125000.0,
-        "weight": 10.1
+        "weight": 10.07
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 16710500.0,
-        "weight": 4.21
+        "weight": 4.19
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14097967.06,
+        "value": 14134221.25,
         "weight": 3.55
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 90211496.67,
-        "weight": 22.72
+        "value": 91222365.18,
+        "weight": 22.89
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 78306478.79,
+        "value": 78592476.31,
         "weight": 19.72
       }
     },
@@ -61935,55 +62609,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 72649999.99,
-        "weight": 17.02
+        "weight": 17.06
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 73315000.02,
-        "weight": 17.18
+        "weight": 17.21
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 12692000.0,
-        "weight": 2.97
+        "weight": 2.98
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 22392000.0,
-        "weight": 5.25
+        "weight": 5.26
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 42585000.0,
-        "weight": 9.98
+        "weight": 10.0
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 18601000.0,
-        "weight": 4.36
+        "weight": 4.37
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13939562.67,
-        "weight": 3.27
+        "value": 14310954.28,
+        "weight": 3.36
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91527182.77,
-        "weight": 21.45
+        "value": 90363980.72,
+        "weight": 21.21
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 79093972.0,
-        "weight": 18.53
+        "value": 79034974.42,
+        "weight": 18.56
       }
     },
     "2026-09-04": {
@@ -61991,13 +62665,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 70612500.0,
-        "weight": 16.58
+        "weight": 16.6
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 71126000.0,
-        "weight": 16.7
+        "weight": 16.72
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -62009,13 +62683,13 @@
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 22824000.0,
-        "weight": 5.36
+        "weight": 5.37
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 44190000.0,
-        "weight": 10.38
+        "weight": 10.39
       },
       "SDGR": {
         "company": "Schrodinger Inc",
@@ -62026,20 +62700,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14113861.71,
-        "weight": 3.31
+        "value": 14437699.24,
+        "weight": 3.39
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 90665930.04,
-        "weight": 21.29
+        "value": 90979165.25,
+        "weight": 21.39
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 79539293.68,
-        "weight": 18.68
+        "value": 78488806.27,
+        "weight": 18.45
       }
     },
     "2026-09-11": {
@@ -62047,13 +62721,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 65325000.0,
-        "weight": 16.24
+        "weight": 16.21
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 64614000.0,
-        "weight": 16.06
+        "weight": 16.03
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -62065,37 +62739,37 @@
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 21474000.0,
-        "weight": 5.34
+        "weight": 5.33
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 36555000.0,
-        "weight": 9.09
+        "weight": 9.07
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 17860000.0,
-        "weight": 4.44
+        "weight": 4.43
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14238861.12,
-        "weight": 3.54
+        "value": 14641644.06,
+        "weight": 3.63
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91283170.19,
-        "weight": 22.69
+        "value": 91602291.54,
+        "weight": 22.73
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 78989640.45,
-        "weight": 19.63
+        "value": 78922846.07,
+        "weight": 19.58
       }
     },
     "2026-09-18": {
@@ -62103,13 +62777,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 71656250.0,
-        "weight": 16.03
+        "weight": 16.04
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 88396000.0,
-        "weight": 19.77
+        "weight": 19.79
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -62138,20 +62812,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14439997.18,
-        "weight": 3.23
+        "value": 14547004.88,
+        "weight": 3.26
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91908378.64,
-        "weight": 20.56
+        "value": 91320167.37,
+        "weight": 20.44
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 79426449.85,
-        "weight": 17.77
+        "value": 79533391.18,
+        "weight": 17.8
       }
     },
     "2026-09-25": {
@@ -62159,13 +62833,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 69625000.0,
-        "weight": 15.55
+        "weight": 15.54
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 90464000.0,
-        "weight": 20.2
+        "weight": 20.19
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -62177,37 +62851,37 @@
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 21888000.0,
-        "weight": 4.89
+        "weight": 4.88
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 36990000.0,
-        "weight": 8.26
+        "weight": 8.25
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 27977500.0,
-        "weight": 6.25
+        "weight": 6.24
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14346661.38,
-        "weight": 3.2
+        "value": 14554133.48,
+        "weight": 3.25
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91625311.76,
-        "weight": 20.46
+        "value": 91287093.16,
+        "weight": 20.37
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 80040890.82,
-        "weight": 17.88
+        "value": 80534826.12,
+        "weight": 17.97
       }
     },
     "2026-10-06": {
@@ -62215,19 +62889,19 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 71675000.0,
-        "weight": 15.54
+        "weight": 15.57
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 91905000.0,
-        "weight": 19.93
+        "weight": 19.96
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 18164000.0,
-        "weight": 3.94
+        "weight": 3.95
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
@@ -62239,31 +62913,31 @@
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 38505000.0,
-        "weight": 8.35
+        "weight": 8.36
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 30970000.0,
-        "weight": 6.72
+        "weight": 6.73
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14353691.81,
-        "weight": 3.11
+        "value": 14519411.76,
+        "weight": 3.15
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91592127.04,
-        "weight": 19.86
+        "value": 92270105.43,
+        "weight": 20.04
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 81048715.87,
-        "weight": 17.57
+        "value": 79439764.46,
+        "weight": 17.25
       }
     },
     "2026-10-07": {
@@ -62271,55 +62945,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 67500000.0,
-        "weight": 15.39
+        "weight": 15.43
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 79178000.0,
-        "weight": 18.05
+        "weight": 18.1
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 17594000.0,
-        "weight": 4.01
+        "weight": 4.02
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 22266000.0,
-        "weight": 5.08
+        "weight": 5.09
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 37845000.0,
-        "weight": 8.63
+        "weight": 8.65
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 27455000.0,
-        "weight": 6.26
+        "weight": 6.28
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14319448.27,
-        "weight": 3.26
+        "value": 14532676.84,
+        "weight": 3.32
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 92578424.02,
-        "weight": 21.1
+        "value": 92859712.94,
+        "weight": 21.22
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 79946666.67,
-        "weight": 18.22
+        "value": 78273678.94,
+        "weight": 17.89
       }
     },
     "2026-10-08": {
@@ -62327,55 +63001,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 65437500.0,
-        "weight": 15.24
+        "weight": 15.27
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 77385000.0,
-        "weight": 18.02
+        "weight": 18.05
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 16226000.0,
-        "weight": 3.78
+        "weight": 3.79
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 21078000.0,
-        "weight": 4.91
+        "weight": 4.92
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 37155000.0,
-        "weight": 8.65
+        "weight": 8.67
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 25925500.0,
-        "weight": 6.04
+        "weight": 6.05
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14332530.67,
-        "weight": 3.34
+        "value": 14618274.68,
+        "weight": 3.41
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 93170001.69,
-        "weight": 21.69
+        "value": 92263620.45,
+        "weight": 21.52
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 78773140.4,
-        "weight": 18.34
+        "value": 78568759.58,
+        "weight": 18.33
       }
     },
     "2026-10-09": {
@@ -62383,19 +63057,19 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 63050000.0,
-        "weight": 14.84
+        "weight": 14.85
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 76208000.0,
-        "weight": 17.93
+        "weight": 17.95
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 15010000.0,
-        "weight": 3.53
+        "weight": 3.54
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
@@ -62407,31 +63081,31 @@
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 36900000.0,
-        "weight": 8.68
+        "weight": 8.69
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 25070500.0,
-        "weight": 5.9
+        "weight": 5.91
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14416949.64,
-        "weight": 3.39
+        "value": 14672334.08,
+        "weight": 3.46
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 92571917.37,
-        "weight": 21.78
+        "value": 91257285.51,
+        "weight": 21.5
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 79070103.94,
-        "weight": 18.61
+        "value": 79614756.08,
+        "weight": 18.76
       }
     },
     "2026-10-12": {
@@ -62439,55 +63113,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 66737500.0,
-        "weight": 15.33
+        "weight": 15.39
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 78023000.0,
-        "weight": 17.92
+        "weight": 17.99
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 16568000.0,
-        "weight": 3.8
+        "weight": 3.82
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 23526000.0,
-        "weight": 5.4
+        "weight": 5.43
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 38550000.0,
-        "weight": 8.85
+        "weight": 8.89
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 25916000.0,
-        "weight": 5.95
+        "weight": 5.98
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14470264.53,
-        "weight": 3.32
+        "value": 14559032.19,
+        "weight": 3.36
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91562219.79,
-        "weight": 21.03
+        "value": 90261977.74,
+        "weight": 20.82
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 80122774.9,
-        "weight": 18.4
+        "value": 79477887.89,
+        "weight": 18.33
       }
     },
     "2026-10-13": {
@@ -62495,55 +63169,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 64437500.0,
-        "weight": 15.19
+        "weight": 15.23
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 74789000.0,
-        "weight": 17.63
+        "weight": 17.68
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 15238000.0,
-        "weight": 3.59
+        "weight": 3.6
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 22644000.0,
-        "weight": 5.34
+        "weight": 5.35
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 37695000.0,
-        "weight": 8.88
+        "weight": 8.91
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 24614500.0,
-        "weight": 5.8
+        "weight": 5.82
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14358523.05,
-        "weight": 3.38
+        "value": 14368585.5,
+        "weight": 3.4
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 90563586.22,
-        "weight": 21.34
+        "value": 89182283.59,
+        "weight": 21.08
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 79985033.37,
-        "weight": 18.85
+        "value": 80101451.59,
+        "weight": 18.93
       }
     },
     "2026-10-14": {
@@ -62551,19 +63225,19 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 62625000.0,
-        "weight": 14.94
+        "weight": 14.93
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 75042000.0,
-        "weight": 17.9
+        "weight": 17.89
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 14573000.0,
-        "weight": 3.48
+        "weight": 3.47
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
@@ -62581,25 +63255,25 @@
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 24595500.0,
-        "weight": 5.87
+        "weight": 5.86
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14170699.22,
+        "value": 14195099.8,
         "weight": 3.38
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 89480284.29,
-        "weight": 21.35
+        "value": 89292772.66,
+        "weight": 21.29
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 80612576.0,
-        "weight": 19.23
+        "value": 81027697.44,
+        "weight": 19.32
       }
     },
     "2026-10-15": {
@@ -62607,55 +63281,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 62775000.0,
-        "weight": 15.05
+        "weight": 15.01
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 75152000.0,
-        "weight": 18.02
+        "weight": 17.97
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 14212000.0,
-        "weight": 3.41
+        "weight": 3.4
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 20574000.0,
-        "weight": 4.93
+        "weight": 4.92
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 35475000.0,
-        "weight": 8.5
+        "weight": 8.48
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 23797500.0,
-        "weight": 5.71
+        "weight": 5.69
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13999602.79,
-        "weight": 3.36
+        "value": 14175419.1,
+        "weight": 3.39
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 89591142.56,
-        "weight": 21.48
+        "value": 90135134.13,
+        "weight": 21.56
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 81544732.2,
-        "weight": 19.55
+        "value": 81830564.96,
+        "weight": 19.57
       }
     },
     "2026-10-16": {
@@ -62663,55 +63337,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 64400000.0,
-        "weight": 15.08
+        "weight": 15.13
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 78243000.0,
-        "weight": 18.33
+        "weight": 18.38
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 15808000.0,
-        "weight": 3.7
+        "weight": 3.71
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 20412000.0,
-        "weight": 4.78
+        "weight": 4.79
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 37095000.0,
-        "weight": 8.69
+        "weight": 8.71
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 24206000.0,
-        "weight": 5.67
+        "weight": 5.69
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13980193.14,
-        "weight": 3.27
+        "value": 14032767.46,
+        "weight": 3.3
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 90436318.76,
-        "weight": 21.18
+        "value": 88989960.98,
+        "weight": 20.9
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 82352722.78,
-        "weight": 19.29
+        "value": 82528283.09,
+        "weight": 19.39
       }
     },
     "2026-10-19": {
@@ -62719,55 +63393,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 61562500.0,
-        "weight": 15.04
+        "weight": 15.0
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 71192000.0,
-        "weight": 17.39
+        "weight": 17.35
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 13167000.0,
-        "weight": 3.22
+        "weight": 3.21
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 20556000.0,
-        "weight": 5.02
+        "weight": 5.01
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 35205000.0,
-        "weight": 8.6
+        "weight": 8.58
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 21470000.0,
-        "weight": 5.25
+        "weight": 5.23
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13839506.11,
-        "weight": 3.38
+        "value": 14186998.04,
+        "weight": 3.46
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 89287319.03,
-        "weight": 21.81
+        "value": 89932247.51,
+        "weight": 21.92
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 83054893.02,
-        "weight": 20.29
+        "value": 83058687.17,
+        "weight": 20.24
       }
     },
     "2026-10-20": {
@@ -62775,55 +63449,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 62550000.0,
-        "weight": 15.11
+        "weight": 15.07
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 70774000.0,
-        "weight": 17.1
+        "weight": 17.05
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 13718000.0,
-        "weight": 3.31
+        "weight": 3.3
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 20844000.0,
-        "weight": 5.04
+        "weight": 5.02
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 36285000.0,
-        "weight": 8.77
+        "weight": 8.74
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 21964000.0,
-        "weight": 5.31
+        "weight": 5.29
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13991612.61,
-        "weight": 3.38
+        "value": 14191209.85,
+        "weight": 3.42
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 90232754.19,
-        "weight": 21.8
+        "value": 91167617.88,
+        "weight": 21.96
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 83588681.59,
-        "weight": 20.19
+        "value": 83656383.78,
+        "weight": 20.15
       }
     },
     "2026-10-21": {
@@ -62831,13 +63505,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 62350000.0,
-        "weight": 14.84
+        "weight": 14.85
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 73425000.0,
-        "weight": 17.47
+        "weight": 17.49
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -62849,37 +63523,37 @@
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 21312000.0,
-        "weight": 5.07
+        "weight": 5.08
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 37395000.0,
-        "weight": 8.9
+        "weight": 8.91
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 22230000.0,
-        "weight": 5.29
+        "weight": 5.3
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13995766.42,
-        "weight": 3.33
+        "value": 14303143.99,
+        "weight": 3.41
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91472252.53,
-        "weight": 21.76
+        "value": 92293380.3,
+        "weight": 21.99
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 84190192.08,
-        "weight": 20.03
+        "value": 82538317.37,
+        "weight": 19.66
       }
     },
     "2026-10-22": {
@@ -62887,55 +63561,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 63125000.0,
-        "weight": 14.95
+        "weight": 15.01
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 74536000.0,
-        "weight": 17.65
+        "weight": 17.72
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 13832000.0,
-        "weight": 3.28
+        "weight": 3.29
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 20970000.0,
-        "weight": 4.97
+        "weight": 4.98
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 37260000.0,
-        "weight": 8.83
+        "weight": 8.86
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 22705000.0,
-        "weight": 5.38
+        "weight": 5.4
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14106158.98,
-        "weight": 3.34
+        "value": 14406639.25,
+        "weight": 3.42
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 92601776.66,
-        "weight": 21.93
+        "value": 92526641.78,
+        "weight": 21.99
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 83064991.33,
-        "weight": 19.67
+        "value": 81331693.36,
+        "weight": 19.33
       }
     },
     "2026-10-23": {
@@ -62978,20 +63652,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14208228.88,
-        "weight": 3.44
+        "value": 14300906.29,
+        "weight": 3.46
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 92835817.58,
-        "weight": 22.45
+        "value": 93126264.55,
+        "weight": 22.52
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 81850667.9,
-        "weight": 19.79
+        "value": 81402720.79,
+        "weight": 19.69
       }
     },
     "2026-10-26": {
@@ -62999,55 +63673,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 61737500.0,
-        "weight": 14.75
+        "weight": 14.79
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 74376500.0,
-        "weight": 17.77
+        "weight": 17.82
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 14060000.0,
-        "weight": 3.36
+        "weight": 3.37
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 20178000.0,
-        "weight": 4.82
+        "weight": 4.83
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 36075000.0,
-        "weight": 8.62
+        "weight": 8.64
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 22610000.0,
-        "weight": 5.4
+        "weight": 5.42
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14103952.1,
-        "weight": 3.37
+        "value": 14327678.84,
+        "weight": 3.43
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 93437443.98,
-        "weight": 22.33
+        "value": 92531995.8,
+        "weight": 22.17
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 81922148.55,
-        "weight": 19.58
+        "value": 81566125.88,
+        "weight": 19.54
       }
     },
     "2026-10-27": {
@@ -63055,55 +63729,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 61262500.0,
-        "weight": 14.66
+        "weight": 14.63
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 73876000.0,
-        "weight": 17.68
+        "weight": 17.64
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 14440000.0,
-        "weight": 3.46
+        "weight": 3.45
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 20268000.0,
-        "weight": 4.85
+        "weight": 4.84
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 35685000.0,
-        "weight": 8.54
+        "weight": 8.52
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 23275000.0,
-        "weight": 5.57
+        "weight": 5.56
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14130355.93,
-        "weight": 3.38
+        "value": 14490533.07,
+        "weight": 3.46
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 92841189.5,
-        "weight": 22.22
+        "value": 93864238.77,
+        "weight": 22.41
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 82086596.32,
-        "weight": 19.64
+        "value": 81694228.52,
+        "weight": 19.5
       }
     },
     "2026-10-28": {
@@ -63111,55 +63785,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 64337500.0,
-        "weight": 14.8
+        "weight": 14.89
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 79365000.0,
-        "weight": 18.26
+        "weight": 18.37
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 15390000.0,
-        "weight": 3.54
+        "weight": 3.56
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 22104000.0,
-        "weight": 5.09
+        "weight": 5.12
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 37350000.0,
-        "weight": 8.59
+        "weight": 8.65
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 25384000.0,
-        "weight": 5.84
+        "weight": 5.88
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14290967.31,
-        "weight": 3.29
+        "value": 14591074.55,
+        "weight": 3.38
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 94177884.13,
-        "weight": 21.67
+        "value": 92702120.44,
+        "weight": 21.46
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 82215516.38,
-        "weight": 18.92
+        "value": 80812817.78,
+        "weight": 18.71
       }
     },
     "2026-10-29": {
@@ -63167,19 +63841,19 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 67637500.0,
-        "weight": 14.91
+        "weight": 14.93
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 84271000.0,
-        "weight": 18.58
+        "weight": 18.6
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 16530000.0,
-        "weight": 3.64
+        "weight": 3.65
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
@@ -63191,31 +63865,31 @@
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 43170000.0,
-        "weight": 9.52
+        "weight": 9.53
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 29326500.0,
-        "weight": 6.46
+        "weight": 6.47
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14390124.11,
-        "weight": 3.17
+        "value": 14617090.26,
+        "weight": 3.23
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 93011882.6,
-        "weight": 20.5
+        "value": 93610060.92,
+        "weight": 20.66
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 81328481.39,
-        "weight": 17.93
+        "value": 79890001.83,
+        "weight": 17.63
       }
     },
     "2026-10-30": {
@@ -63223,55 +63897,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 67825000.0,
-        "weight": 14.94
+        "weight": 14.98
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 85624000.0,
-        "weight": 18.87
+        "weight": 18.92
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 16112000.0,
-        "weight": 3.55
+        "weight": 3.56
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 23814000.0,
-        "weight": 5.25
+        "weight": 5.26
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 43260000.0,
-        "weight": 9.53
+        "weight": 9.56
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 28490500.0,
-        "weight": 6.28
+        "weight": 6.29
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14415781.54,
-        "weight": 3.18
+        "value": 14462488.88,
+        "weight": 3.2
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 93922856.94,
-        "weight": 20.69
+        "value": 93609644.82,
+        "weight": 20.68
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 80399776.99,
-        "weight": 17.71
+        "value": 79422651.15,
+        "weight": 17.55
       }
     },
     "2026-11-02": {
@@ -63279,55 +63953,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 64275000.0,
-        "weight": 14.73
+        "weight": 14.8
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 79442000.0,
-        "weight": 18.21
+        "weight": 18.29
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 15314000.0,
-        "weight": 3.51
+        "weight": 3.53
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 22446000.0,
-        "weight": 5.15
+        "weight": 5.17
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 40845000.0,
-        "weight": 9.36
+        "weight": 9.4
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 25783000.0,
-        "weight": 5.91
+        "weight": 5.94
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14263309.35,
-        "weight": 3.27
+        "value": 14306517.24,
+        "weight": 3.29
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 93922439.45,
-        "weight": 21.53
+        "value": 92650778.1,
+        "weight": 21.33
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 79929444.16,
-        "weight": 18.32
+        "value": 79243060.9,
+        "weight": 18.25
       }
     },
     "2026-11-03": {
@@ -63335,13 +64009,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 62487500.0,
-        "weight": 14.37
+        "weight": 14.39
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 86328000.0,
-        "weight": 19.85
+        "weight": 19.88
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -63359,31 +64033,31 @@
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 38805000.0,
-        "weight": 8.92
+        "weight": 8.94
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 24880500.0,
-        "weight": 5.72
+        "weight": 5.73
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14109485.77,
-        "weight": 3.24
+        "value": 14432133.42,
+        "weight": 3.32
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 92960368.7,
-        "weight": 21.38
+        "value": 91737198.47,
+        "weight": 21.13
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 79748707.95,
-        "weight": 18.34
+        "value": 79970272.52,
+        "weight": 18.42
       }
     },
     "2026-11-04": {
@@ -63391,55 +64065,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 62487500.0,
-        "weight": 14.35
+        "weight": 14.39
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 85580000.0,
-        "weight": 19.65
+        "weight": 19.7
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 13984000.0,
-        "weight": 3.21
+        "weight": 3.22
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 21348000.0,
-        "weight": 4.9
+        "weight": 4.91
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 39495000.0,
-        "weight": 9.07
+        "weight": 9.09
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 25821000.0,
-        "weight": 5.93
+        "weight": 5.94
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14233371.94,
-        "weight": 3.27
+        "value": 14247973.05,
+        "weight": 3.28
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 92043736.36,
-        "weight": 21.14
+        "value": 91051403.51,
+        "weight": 20.96
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 80480559.88,
-        "weight": 18.48
+        "value": 80374887.76,
+        "weight": 18.5
       }
     },
     "2026-11-05": {
@@ -63447,55 +64121,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 64718750.0,
-        "weight": 14.71
+        "weight": 14.79
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 83171000.0,
-        "weight": 18.91
+        "weight": 19.0
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 14744000.0,
-        "weight": 3.35
+        "weight": 3.37
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 22158000.0,
-        "weight": 5.04
+        "weight": 5.06
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 41685000.0,
-        "weight": 9.48
+        "weight": 9.52
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 27094000.0,
-        "weight": 6.16
+        "weight": 6.19
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14051747.86,
-        "weight": 3.19
+        "value": 14037281.69,
+        "weight": 3.21
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91355649.83,
-        "weight": 20.77
+        "value": 90565423.48,
+        "weight": 20.69
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 80887756.96,
-        "weight": 18.39
+        "value": 79541715.16,
+        "weight": 18.17
       }
     },
     "2026-11-06": {
@@ -63503,13 +64177,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 60700000.0,
-        "weight": 14.37
+        "weight": 14.39
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 77473000.0,
-        "weight": 18.34
+        "weight": 18.36
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -63521,37 +64195,37 @@
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 19980000.0,
-        "weight": 4.73
+        "weight": 4.74
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 38805000.0,
-        "weight": 9.19
+        "weight": 9.2
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 27331500.0,
-        "weight": 6.47
+        "weight": 6.48
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13843958.17,
-        "weight": 3.28
+        "value": 13923732.05,
+        "weight": 3.3
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 90868045.91,
-        "weight": 21.51
+        "value": 91616191.85,
+        "weight": 21.72
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 80049267.91,
-        "weight": 18.95
+        "value": 78728758.47,
+        "weight": 18.66
       }
     },
     "2026-11-09": {
@@ -63594,20 +64268,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13731972.35,
-        "weight": 3.17
+        "value": 14015619.31,
+        "weight": 3.24
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91922325.4,
-        "weight": 21.24
+        "value": 92743668.89,
+        "weight": 21.42
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 79231123.78,
-        "weight": 18.3
+        "value": 78129007.32,
+        "weight": 18.05
       }
     },
     "2026-11-10": {
@@ -63615,13 +64289,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 62550000.0,
-        "weight": 13.92
+        "weight": 13.93
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 92884000.0,
-        "weight": 20.67
+        "weight": 20.68
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -63650,20 +64324,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13822594.13,
-        "weight": 3.08
+        "value": 14168046.13,
+        "weight": 3.15
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 93053569.89,
-        "weight": 20.7
+        "value": 92244296.13,
+        "weight": 20.54
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 78627545.64,
-        "weight": 17.49
+        "value": 78768168.11,
+        "weight": 17.54
       }
     },
     "2026-11-11": {
@@ -63677,7 +64351,7 @@
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 88594000.0,
-        "weight": 20.46
+        "weight": 20.47
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -63695,7 +64369,7 @@
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 37725000.0,
-        "weight": 8.71
+        "weight": 8.72
       },
       "SDGR": {
         "company": "Schrodinger Inc",
@@ -63706,20 +64380,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13972921.71,
-        "weight": 3.23
+        "value": 14202430.97,
+        "weight": 3.28
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 92552528.48,
-        "weight": 21.38
+        "value": 91830457.83,
+        "weight": 21.22
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 79270784.89,
-        "weight": 18.31
+        "value": 79680575.44,
+        "weight": 18.41
       }
     },
     "2026-11-12": {
@@ -63727,13 +64401,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 57187500.0,
-        "weight": 13.18
+        "weight": 13.21
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 87373000.0,
-        "weight": 20.14
+        "weight": 20.18
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -63751,31 +64425,31 @@
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 38715000.0,
-        "weight": 8.93
+        "weight": 8.94
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 29944000.0,
-        "weight": 6.9
+        "weight": 6.92
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14006832.99,
-        "weight": 3.23
+        "value": 14285853.54,
+        "weight": 3.3
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 92137307.35,
-        "weight": 21.24
+        "value": 91332361.45,
+        "weight": 21.1
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 80189014.26,
-        "weight": 18.49
+        "value": 79855931.57,
+        "weight": 18.45
       }
     },
     "2026-11-13": {
@@ -63783,25 +64457,25 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 53275000.0,
-        "weight": 12.69
+        "weight": 12.7
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 83479000.0,
-        "weight": 19.88
+        "weight": 19.89
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 12654000.0,
-        "weight": 3.01
+        "weight": 3.02
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 18990000.0,
-        "weight": 4.52
+        "weight": 4.53
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
@@ -63818,20 +64492,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14089106.65,
-        "weight": 3.36
+        "value": 14197748.79,
+        "weight": 3.38
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91637546.59,
-        "weight": 21.83
+        "value": 90745372.46,
+        "weight": 21.63
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 80365489.32,
-        "weight": 19.14
+        "value": 80906069.68,
+        "weight": 19.28
       }
     },
     "2026-11-16": {
@@ -63839,19 +64513,19 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 52800000.0,
-        "weight": 12.88
+        "weight": 12.89
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 78760000.0,
-        "weight": 19.21
+        "weight": 19.23
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 12103000.0,
-        "weight": 2.95
+        "weight": 2.96
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
@@ -63863,31 +64537,31 @@
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 34245000.0,
-        "weight": 8.35
+        "weight": 8.36
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 28053500.0,
-        "weight": 6.84
+        "weight": 6.85
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14002215.3,
-        "weight": 3.42
+        "value": 14400265.31,
+        "weight": 3.52
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 91048596.19,
-        "weight": 22.21
+        "value": 89814047.38,
+        "weight": 21.93
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 81422328.33,
-        "weight": 19.86
+        "value": 81916964.0,
+        "weight": 20.0
       }
     },
     "2026-11-17": {
@@ -63895,55 +64569,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 50462500.0,
-        "weight": 12.79
+        "weight": 12.88
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 71236000.0,
-        "weight": 18.05
+        "weight": 18.18
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 11039000.0,
-        "weight": 2.8
+        "weight": 2.82
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 17748000.0,
-        "weight": 4.5
+        "weight": 4.53
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 31410000.0,
-        "weight": 7.96
+        "weight": 8.02
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 25992000.0,
-        "weight": 6.59
+        "weight": 6.63
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14201942.73,
-        "weight": 3.6
+        "value": 14492645.41,
+        "weight": 3.7
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 90114159.11,
-        "weight": 22.83
+        "value": 88496739.34,
+        "weight": 22.59
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 82439673.13,
-        "weight": 20.89
+        "value": 80954158.96,
+        "weight": 20.66
       }
     },
     "2026-11-18": {
@@ -63951,55 +64625,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 50187500.0,
-        "weight": 12.94
+        "weight": 12.9
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 69773000.0,
-        "weight": 17.99
+        "weight": 17.93
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 10336000.0,
-        "weight": 2.67
+        "weight": 2.66
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 17604000.0,
-        "weight": 4.54
+        "weight": 4.52
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 30975000.0,
-        "weight": 7.99
+        "weight": 7.96
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 24377000.0,
-        "weight": 6.29
+        "weight": 6.26
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14293050.56,
-        "weight": 3.69
+        "value": 14464721.74,
+        "weight": 3.72
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 88792449.31,
-        "weight": 22.9
+        "value": 89525303.97,
+        "weight": 23.01
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 81470724.46,
-        "weight": 21.01
+        "value": 81861403.84,
+        "weight": 21.04
       }
     },
     "2026-11-19": {
@@ -64013,13 +64687,13 @@
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 69982000.0,
-        "weight": 17.84
+        "weight": 17.83
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 10735000.0,
-        "weight": 2.74
+        "weight": 2.73
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
@@ -64037,25 +64711,25 @@
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 25840000.0,
-        "weight": 6.59
+        "weight": 6.58
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14265511.46,
-        "weight": 3.64
+        "value": 14356603.56,
+        "weight": 3.66
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 89824450.86,
-        "weight": 22.89
+        "value": 89378916.22,
+        "weight": 22.77
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 82383758.44,
-        "weight": 21.0
+        "value": 82905843.39,
+        "weight": 21.12
       }
     },
     "2026-11-20": {
@@ -64063,55 +64737,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 48662500.0,
-        "weight": 12.63
+        "weight": 12.69
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 65571000.0,
-        "weight": 17.01
+        "weight": 17.1
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 10336000.0,
-        "weight": 2.68
+        "weight": 2.7
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 17136000.0,
-        "weight": 4.45
+        "weight": 4.47
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 31410000.0,
-        "weight": 8.15
+        "weight": 8.19
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 25023000.0,
-        "weight": 6.49
+        "weight": 6.53
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14158882.3,
-        "weight": 3.67
+        "value": 14231550.76,
+        "weight": 3.71
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 89677573.96,
-        "weight": 23.27
+        "value": 88318764.6,
+        "weight": 23.04
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 83434862.52,
-        "weight": 21.65
+        "value": 82694232.4,
+        "weight": 21.57
       }
     },
     "2026-11-23": {
@@ -64119,55 +64793,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 48875000.0,
-        "weight": 13.05
+        "weight": 13.0
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 59444000.0,
-        "weight": 15.87
+        "weight": 15.81
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 9310000.0,
-        "weight": 2.49
+        "weight": 2.48
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 18000000.0,
-        "weight": 4.8
+        "weight": 4.79
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 31350000.0,
-        "weight": 8.37
+        "weight": 8.34
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 21783500.0,
-        "weight": 5.81
+        "weight": 5.79
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14035551.74,
-        "weight": 3.75
+        "value": 14308690.58,
+        "weight": 3.81
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 88613879.87,
-        "weight": 23.65
+        "value": 89306354.06,
+        "weight": 23.75
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 83221901.25,
-        "weight": 22.21
+        "value": 83629023.4,
+        "weight": 22.24
       }
     },
     "2026-11-24": {
@@ -64175,55 +64849,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 54100000.0,
-        "weight": 13.85
+        "weight": 13.95
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 62744000.0,
-        "weight": 16.06
+        "weight": 16.17
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 10127000.0,
-        "weight": 2.59
+        "weight": 2.61
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 18270000.0,
-        "weight": 4.68
+        "weight": 4.71
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 34290000.0,
-        "weight": 8.78
+        "weight": 8.84
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 23180000.0,
-        "weight": 5.93
+        "weight": 5.98
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14111629.18,
-        "weight": 3.61
+        "value": 14099047.84,
+        "weight": 3.63
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 89604769.33,
-        "weight": 22.94
+        "value": 88436882.65,
+        "weight": 22.8
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 84162657.12,
-        "weight": 21.55
+        "value": 82696752.12,
+        "weight": 21.32
       }
     },
     "2026-11-25": {
@@ -64237,7 +64911,7 @@
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 60313000.0,
-        "weight": 15.44
+        "weight": 15.43
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -64255,7 +64929,7 @@
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 36390000.0,
-        "weight": 9.32
+        "weight": 9.31
       },
       "SDGR": {
         "company": "Schrodinger Inc",
@@ -64266,20 +64940,20 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13904873.67,
-        "weight": 3.56
+        "value": 14139570.24,
+        "weight": 3.62
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 88732392.61,
-        "weight": 22.72
+        "value": 88186966.64,
+        "weight": 22.57
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 83224437.05,
-        "weight": 21.31
+        "value": 83744694.13,
+        "weight": 21.43
       }
     },
     "2026-11-27": {
@@ -64287,13 +64961,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 53200000.0,
-        "weight": 13.73
+        "weight": 13.72
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 60214000.0,
-        "weight": 15.54
+        "weight": 15.53
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -64317,25 +64991,25 @@
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 23161000.0,
-        "weight": 5.98
+        "weight": 5.97
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13944837.99,
-        "weight": 3.6
+        "value": 14188505.57,
+        "weight": 3.66
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 88481641.51,
-        "weight": 22.83
+        "value": 88490624.19,
+        "weight": 22.82
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 84279065.94,
-        "weight": 21.74
+        "value": 84214507.65,
+        "weight": 21.72
       }
     },
     "2026-11-30": {
@@ -64343,55 +65017,55 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 52962500.0,
-        "weight": 13.57
+        "weight": 13.53
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 61501000.0,
-        "weight": 15.76
+        "weight": 15.71
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 10298000.0,
-        "weight": 2.64
+        "weight": 2.63
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 18576000.0,
-        "weight": 4.76
+        "weight": 4.75
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 36060000.0,
-        "weight": 9.24
+        "weight": 9.21
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 23284500.0,
-        "weight": 5.97
+        "weight": 5.95
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13993099.38,
+        "value": 14062888.56,
         "weight": 3.59
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 88786313.72,
-        "weight": 22.75
+        "value": 89538957.18,
+        "weight": 22.88
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 84751877.32,
-        "weight": 21.72
+        "value": 85126937.4,
+        "weight": 21.75
       }
     },
     "2026-12-04": {
@@ -64399,13 +65073,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 59087500.0,
-        "weight": 14.07
+        "weight": 14.09
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 70521000.0,
-        "weight": 16.79
+        "weight": 16.82
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -64423,31 +65097,31 @@
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 42765000.0,
-        "weight": 10.18
+        "weight": 10.2
       },
       "SDGR": {
         "company": "Schrodinger Inc",
         "shares": 950000,
         "value": 24225000.0,
-        "weight": 5.77
+        "weight": 5.78
       },
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 13869212.39,
-        "weight": 3.3
+        "value": 14198963.61,
+        "weight": 3.39
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 89838149.7,
-        "weight": 21.39
+        "value": 90297730.75,
+        "weight": 21.53
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 85670129.25,
-        "weight": 20.4
+        "value": 84290562.76,
+        "weight": 20.1
       }
     },
     "2026-12-07": {
@@ -64455,31 +65129,31 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1250000,
         "value": 57787500.0,
-        "weight": 13.94
+        "weight": 13.96
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 1100000,
         "value": 69399000.0,
-        "weight": 16.74
+        "weight": 16.76
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 3800000,
         "value": 12198000.0,
-        "weight": 2.94
+        "weight": 2.95
       },
       "NTLA": {
         "company": "Intellia Therapeutics Inc",
         "shares": 1800000,
         "value": 19998000.0,
-        "weight": 4.82
+        "weight": 4.83
       },
       "BEAM": {
         "company": "Beam Therapeutics Inc",
         "shares": 1500000,
         "value": 41655000.0,
-        "weight": 10.05
+        "weight": 10.06
       },
       "SDGR": {
         "company": "Schrodinger Inc",
@@ -64490,20 +65164,76 @@
       "EXAI": {
         "company": "Exscientia plc",
         "shares": 2500000,
-        "value": 14003413.39,
+        "value": 14008664.91,
         "weight": 3.38
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 200000,
-        "value": 90599458.69,
-        "weight": 21.85
+        "value": 89931945.55,
+        "weight": 21.72
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 80000,
-        "value": 84828417.73,
-        "weight": 20.46
+        "value": 84839085.52,
+        "weight": 20.49
+      }
+    },
+    "2026-12-08": {
+      "CRSP": {
+        "company": "CRISPR Therapeutics AG",
+        "shares": 1250000,
+        "value": 57650000.0,
+        "weight": 14.01
+      },
+      "TEM": {
+        "company": "Tempus AI Inc",
+        "shares": 1100000,
+        "value": 67562000.0,
+        "weight": 16.41
+      },
+      "RXRX": {
+        "company": "Recursion Pharmaceuticals",
+        "shares": 3800000,
+        "value": 11818000.0,
+        "weight": 2.87
+      },
+      "NTLA": {
+        "company": "Intellia Therapeutics Inc",
+        "shares": 1800000,
+        "value": 19476000.0,
+        "weight": 4.73
+      },
+      "BEAM": {
+        "company": "Beam Therapeutics Inc",
+        "shares": 1500000,
+        "value": 41250000.0,
+        "weight": 10.02
+      },
+      "SDGR": {
+        "company": "Schrodinger Inc",
+        "shares": 950000,
+        "value": 23284500.0,
+        "weight": 5.66
+      },
+      "EXAI": {
+        "company": "Exscientia plc",
+        "shares": 2500000,
+        "value": 13882900.33,
+        "weight": 3.37
+      },
+      "VRTX": {
+        "company": "Vertex Pharmaceuticals Inc",
+        "shares": 200000,
+        "value": 90927274.15,
+        "weight": 22.09
+      },
+      "REGN": {
+        "company": "Regeneron Pharmaceuticals",
+        "shares": 80000,
+        "value": 85748578.53,
+        "weight": 20.83
       }
     }
   },
@@ -64513,19 +65243,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 893825387.02,
-        "weight": 36.63
+        "weight": 36.56
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 294448240.76,
-        "weight": 12.07
+        "value": 295513640.97,
+        "weight": 12.09
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 339313670.94,
-        "weight": 13.91
+        "value": 342994314.12,
+        "weight": 14.03
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -64543,13 +65273,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 98576803.55,
-        "weight": 4.04
+        "weight": 4.03
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 761071516.62,
-        "weight": 31.19
+        "weight": 31.13
       }
     },
     "2026-06-16": {
@@ -64557,19 +65287,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 919322947.34,
-        "weight": 37.47
+        "weight": 37.29
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 290501958.65,
-        "weight": 11.84
+        "value": 297257347.25,
+        "weight": 12.06
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 337939152.23,
-        "weight": 13.77
+        "value": 342830777.02,
+        "weight": 13.91
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -64587,13 +65317,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 97578829.49,
-        "weight": 3.98
+        "weight": 3.96
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 754718687.92,
-        "weight": 30.76
+        "weight": 30.62
       }
     },
     "2026-06-17": {
@@ -64601,25 +65331,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 938993293.69,
-        "weight": 37.89
+        "weight": 37.69
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 292392406.79,
-        "weight": 11.8
+        "value": 294140162.79,
+        "weight": 11.81
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 334905260.2,
-        "weight": 13.51
+        "value": 346013234.31,
+        "weight": 13.89
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 45016703.52,
-        "weight": 1.82
+        "weight": 1.81
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -64631,13 +65361,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 100363264.26,
-        "weight": 4.05
+        "weight": 4.03
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 758878249.59,
-        "weight": 30.62
+        "weight": 30.46
       }
     },
     "2026-06-18": {
@@ -64645,19 +65375,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 944635612.66,
-        "weight": 37.98
+        "weight": 37.94
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 295628481.83,
-        "weight": 11.89
+        "value": 291251802.21,
+        "weight": 11.7
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 338495515.68,
-        "weight": 13.61
+        "value": 345971259.77,
+        "weight": 13.89
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -64675,13 +65405,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 98229080.25,
-        "weight": 3.95
+        "weight": 3.94
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 758121309.87,
-        "weight": 30.48
+        "weight": 30.45
       }
     },
     "2026-06-19": {
@@ -64689,19 +65419,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 964568621.72,
-        "weight": 38.75
+        "weight": 38.67
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 297372865.73,
-        "weight": 11.95
+        "value": 293509730.83,
+        "weight": 11.77
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 338334123.57,
-        "weight": 13.59
+        "value": 347377855.47,
+        "weight": 13.93
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -64719,13 +65449,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 96096528.91,
-        "weight": 3.86
+        "weight": 3.85
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 740017835.0,
-        "weight": 29.73
+        "weight": 29.67
       }
     },
     "2026-06-22": {
@@ -64733,25 +65463,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 990288393.27,
-        "weight": 39.63
+        "weight": 39.52
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 294254469.9,
-        "weight": 11.77
+        "value": 291184441.93,
+        "weight": 11.62
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 341474838.96,
-        "weight": 13.66
+        "value": 351328004.57,
+        "weight": 14.02
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 45141472.5,
-        "weight": 1.81
+        "weight": 1.8
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -64763,13 +65493,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 96500677.65,
-        "weight": 3.86
+        "weight": 3.85
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 723611288.03,
-        "weight": 28.96
+        "weight": 28.88
       }
     },
     "2026-06-23": {
@@ -64777,19 +65507,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 973352947.54,
-        "weight": 39.13
+        "weight": 39.02
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 291364986.86,
-        "weight": 11.71
+        "value": 289617272.0,
+        "weight": 11.61
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 341433414.97,
-        "weight": 13.73
+        "value": 350487319.4,
+        "weight": 14.05
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -64807,13 +65537,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 94989448.48,
-        "weight": 3.82
+        "weight": 3.81
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 732486541.63,
-        "weight": 29.45
+        "weight": 29.36
       }
     },
     "2026-06-24": {
@@ -64821,19 +65551,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 996300509.22,
-        "weight": 39.57
+        "weight": 39.49
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 293623792.94,
-        "weight": 11.66
+        "value": 289082626.31,
+        "weight": 11.46
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 342821561.41,
-        "weight": 13.62
+        "value": 352604513.76,
+        "weight": 13.98
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -64857,7 +65587,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 734887113.6,
-        "weight": 29.19
+        "weight": 29.13
       }
     },
     "2026-06-25": {
@@ -64865,19 +65595,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1024998549.94,
-        "weight": 40.02
+        "weight": 40.0
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 291297600.4,
-        "weight": 11.37
+        "value": 285083218.38,
+        "weight": 11.13
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 346719899.37,
-        "weight": 13.54
+        "value": 354067395.93,
+        "weight": 13.82
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -64901,7 +65631,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 748953513.02,
-        "weight": 29.24
+        "weight": 29.23
       }
     },
     "2026-06-26": {
@@ -64909,25 +65639,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1029279108.32,
-        "weight": 40.46
+        "weight": 40.36
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 289729821.44,
-        "weight": 11.39
+        "value": 284977917.28,
+        "weight": 11.17
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 345890240.85,
-        "weight": 13.6
+        "value": 357262673.94,
+        "weight": 14.01
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 44221426.55,
-        "weight": 1.74
+        "weight": 1.73
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -64939,13 +65669,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 98904879.7,
-        "weight": 3.89
+        "weight": 3.88
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 727930777.82,
-        "weight": 28.62
+        "weight": 28.54
       }
     },
     "2026-06-29": {
@@ -64953,25 +65683,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1026902000.0,
-        "weight": 40.64
+        "weight": 40.57
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 289194967.99,
-        "weight": 11.45
+        "value": 283831022.93,
+        "weight": 11.21
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 347979665.56,
-        "weight": 13.77
+        "value": 358026750.15,
+        "weight": 14.14
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 44912000.0,
-        "weight": 1.78
+        "weight": 1.77
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -64989,7 +65719,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 711000000.0,
-        "weight": 28.14
+        "weight": 28.09
       }
     },
     "2026-07-02": {
@@ -64997,25 +65727,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1012979000.0,
-        "weight": 43.89
+        "weight": 43.77
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 285194005.83,
-        "weight": 12.36
+        "value": 287812602.51,
+        "weight": 12.44
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 349423360.2,
-        "weight": 15.14
+        "value": 353282521.16,
+        "weight": 15.26
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 49280000.0,
-        "weight": 2.14
+        "weight": 2.13
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -65027,13 +65757,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 100116000.0,
-        "weight": 4.34
+        "weight": 4.33
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 502920000.0,
-        "weight": 21.79
+        "weight": 21.73
       }
     },
     "2026-07-06": {
@@ -65041,19 +65771,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1031823500.0,
-        "weight": 43.88
+        "weight": 43.78
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 285088663.81,
-        "weight": 12.12
+        "value": 290334656.39,
+        "weight": 12.32
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 352576728.15,
-        "weight": 14.99
+        "value": 352946292.71,
+        "weight": 14.97
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65065,19 +65795,19 @@
         "company": "Recursion Pharmaceuticals",
         "shares": 2200000,
         "value": 8360000.0,
-        "weight": 0.36
+        "weight": 0.35
       },
       "CRSP": {
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 108144000.0,
-        "weight": 4.6
+        "weight": 4.59
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 517200000.0,
-        "weight": 22.0
+        "weight": 21.94
       }
     },
     "2026-07-07": {
@@ -65085,19 +65815,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1020051000.0,
-        "weight": 43.29
+        "weight": 43.26
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 283941323.75,
-        "weight": 12.05
+        "value": 288591336.79,
+        "weight": 12.24
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 353330782.54,
-        "weight": 15.0
+        "value": 350559499.69,
+        "weight": 14.87
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65115,13 +65845,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 111402000.0,
-        "weight": 4.73
+        "weight": 4.72
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 530160000.0,
-        "weight": 22.5
+        "weight": 22.48
       }
     },
     "2026-07-09": {
@@ -65129,19 +65859,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1033455500.0,
-        "weight": 43.8
+        "weight": 43.73
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 287924450.64,
-        "weight": 12.2
+        "value": 286146080.42,
+        "weight": 12.11
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 348648780.04,
-        "weight": 14.78
+        "value": 354169920.95,
+        "weight": 14.99
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65159,13 +65889,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 106560000.0,
-        "weight": 4.52
+        "weight": 4.51
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 528880000.0,
-        "weight": 22.42
+        "weight": 22.38
       }
     },
     "2026-07-13": {
@@ -65173,19 +65903,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1010293000.0,
-        "weight": 43.8
+        "weight": 43.72
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 290447484.62,
-        "weight": 12.59
+        "value": 283593028.57,
+        "weight": 12.27
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 348316961.65,
-        "weight": 15.1
+        "value": 359080820.91,
+        "weight": 15.54
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65209,7 +65939,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 507160000.0,
-        "weight": 21.99
+        "weight": 21.95
       }
     },
     "2026-07-15": {
@@ -65217,25 +65947,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 979659000.0,
-        "weight": 42.7
+        "weight": 42.59
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 288703487.54,
-        "weight": 12.58
+        "value": 283733842.91,
+        "weight": 12.34
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 345961474.4,
-        "weight": 15.08
+        "value": 356766448.64,
+        "weight": 15.51
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 46936000.0,
-        "weight": 2.05
+        "weight": 2.04
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -65247,13 +65977,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 90828000.0,
-        "weight": 3.96
+        "weight": 3.95
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 534880000.0,
-        "weight": 23.31
+        "weight": 23.25
       }
     },
     "2026-07-16": {
@@ -65261,25 +65991,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 983135500.0,
-        "weight": 42.75
+        "weight": 42.61
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 286257280.91,
-        "weight": 12.45
+        "value": 286143910.02,
+        "weight": 12.4
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 349524540.48,
-        "weight": 15.2
+        "value": 357635996.98,
+        "weight": 15.5
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 45800000.0,
-        "weight": 1.99
+        "weight": 1.98
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -65291,13 +66021,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 92466000.0,
-        "weight": 4.02
+        "weight": 4.01
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 535040000.0,
-        "weight": 23.27
+        "weight": 23.19
       }
     },
     "2026-07-17": {
@@ -65305,25 +66035,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 993794500.0,
-        "weight": 43.09
+        "weight": 42.99
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 283703236.91,
-        "weight": 12.3
+        "value": 289443879.76,
+        "weight": 12.52
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 354371027.86,
-        "weight": 15.36
+        "value": 353817960.28,
+        "weight": 15.31
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 42872000.0,
-        "weight": 1.86
+        "weight": 1.85
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -65335,13 +66065,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 87426000.0,
-        "weight": 3.79
+        "weight": 3.78
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 537760000.0,
-        "weight": 23.31
+        "weight": 23.26
       }
     },
     "2026-08-13": {
@@ -65349,19 +66079,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1037238000.0,
-        "weight": 41.4
+        "weight": 41.33
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 283844105.97,
-        "weight": 11.33
+        "value": 291111010.31,
+        "weight": 11.6
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 352087011.47,
-        "weight": 14.05
+        "value": 348806239.28,
+        "weight": 13.9
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65379,13 +66109,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 97182000.0,
-        "weight": 3.88
+        "weight": 3.87
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 684160000.0,
-        "weight": 27.31
+        "weight": 27.26
       }
     },
     "2026-08-14": {
@@ -65393,19 +66123,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1026179500.0,
-        "weight": 40.57
+        "weight": 40.62
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 286255109.67,
-        "weight": 11.32
+        "value": 288347485.73,
+        "weight": 11.41
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 352945154.59,
-        "weight": 13.95
+        "value": 347913618.69,
+        "weight": 13.77
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65423,13 +66153,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 97182000.0,
-        "weight": 3.84
+        "weight": 3.85
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 716040000.0,
-        "weight": 28.31
+        "weight": 28.34
       }
     },
     "2026-08-17": {
@@ -65437,19 +66167,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1003136000.0,
-        "weight": 40.4
+        "weight": 40.5
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 289556361.82,
-        "weight": 11.66
+        "value": 286731234.53,
+        "weight": 11.58
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 349177196.21,
-        "weight": 14.06
+        "value": 345645029.94,
+        "weight": 13.96
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65467,13 +66197,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 96390000.0,
-        "weight": 3.88
+        "weight": 3.89
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 696160000.0,
-        "weight": 28.04
+        "weight": 28.11
       }
     },
     "2026-08-21": {
@@ -65486,14 +66216,14 @@
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 291224140.25,
-        "weight": 11.4
+        "value": 287327422.9,
+        "weight": 11.25
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 344231210.19,
-        "weight": 13.48
+        "value": 348205169.53,
+        "weight": 13.63
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65525,19 +66255,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 985660000.0,
-        "weight": 39.29
+        "weight": 39.24
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 288459541.72,
-        "weight": 11.5
+        "value": 286603038.15,
+        "weight": 11.41
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 343350297.43,
-        "weight": 13.69
+        "value": 348295173.88,
+        "weight": 13.87
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65561,7 +66291,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 730120000.0,
-        "weight": 29.11
+        "weight": 29.07
       }
     },
     "2026-09-11": {
@@ -65569,19 +66299,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 954550000.0,
-        "weight": 39.87
+        "weight": 39.77
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 286842662.42,
-        "weight": 11.98
+        "value": 289026674.98,
+        "weight": 12.04
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 341111464.05,
-        "weight": 14.25
+        "value": 345433517.3,
+        "weight": 14.39
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65599,13 +66329,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 94068000.0,
-        "weight": 3.93
+        "weight": 3.92
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 663440000.0,
-        "weight": 27.71
+        "weight": 27.64
       }
     },
     "2026-09-18": {
@@ -65613,19 +66343,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 979574000.0,
-        "weight": 39.33
+        "weight": 39.28
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 287439082.48,
-        "weight": 11.54
+        "value": 293343773.81,
+        "weight": 11.76
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 343638024.22,
-        "weight": 13.8
+        "value": 340497077.24,
+        "weight": 13.65
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65649,7 +66379,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 704960000.0,
-        "weight": 28.3
+        "weight": 28.27
       }
     },
     "2026-09-25": {
@@ -65657,25 +66387,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1004606500.0,
-        "weight": 38.94
+        "weight": 38.85
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 286714416.22,
-        "weight": 11.11
+        "value": 292207928.93,
+        "weight": 11.3
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 343726848.05,
-        "weight": 13.32
+        "value": 343819653.74,
+        "weight": 13.3
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 65792000.0,
-        "weight": 2.55
+        "weight": 2.54
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -65687,13 +66417,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 100260000.0,
-        "weight": 3.89
+        "weight": 3.88
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 770360000.0,
-        "weight": 29.86
+        "weight": 29.79
       }
     },
     "2026-10-06": {
@@ -65701,19 +66431,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 971652000.0,
-        "weight": 38.26
+        "weight": 38.23
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 289138994.92,
-        "weight": 11.38
+        "value": 289886881.07,
+        "weight": 11.4
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 340902725.67,
-        "weight": 13.42
+        "value": 342073992.7,
+        "weight": 13.46
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65737,7 +66467,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 757600000.0,
-        "weight": 29.83
+        "weight": 29.81
       }
     },
     "2026-10-07": {
@@ -65745,19 +66475,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 983866500.0,
-        "weight": 38.63
+        "weight": 38.57
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 293457771.43,
-        "weight": 11.52
+        "value": 287024117.24,
+        "weight": 11.25
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 336031033.17,
-        "weight": 13.2
+        "value": 346941311.8,
+        "weight": 13.6
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65775,13 +66505,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 97200000.0,
-        "weight": 3.82
+        "weight": 3.81
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 768280000.0,
-        "weight": 30.17
+        "weight": 30.12
       }
     },
     "2026-10-08": {
@@ -65789,19 +66519,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1010412000.0,
-        "weight": 39.19
+        "weight": 39.17
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 292321485.14,
-        "weight": 11.34
+        "value": 290262482.1,
+        "weight": 11.25
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 339310029.94,
-        "weight": 13.16
+        "value": 342583378.26,
+        "weight": 13.28
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65825,7 +66555,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 776480000.0,
-        "weight": 30.11
+        "weight": 30.1
       }
     },
     "2026-10-09": {
@@ -65833,25 +66563,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 994160000.0,
-        "weight": 38.66
+        "weight": 38.63
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 289999535.29,
-        "weight": 11.28
+        "value": 290599126.38,
+        "weight": 11.29
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 337587265.42,
-        "weight": 13.13
+        "value": 339008098.87,
+        "weight": 13.17
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 55424000.0,
-        "weight": 2.16
+        "weight": 2.15
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -65869,7 +66599,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 795120000.0,
-        "weight": 30.92
+        "weight": 30.89
       }
     },
     "2026-10-12": {
@@ -65877,19 +66607,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1002379500.0,
-        "weight": 38.11
+        "weight": 38.21
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 287135658.95,
+        "value": 286397738.9,
         "weight": 10.92
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 342390743.56,
-        "weight": 13.02
+        "value": 336171070.69,
+        "weight": 12.81
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65901,19 +66631,19 @@
         "company": "Recursion Pharmaceuticals",
         "shares": 2200000,
         "value": 9592000.0,
-        "weight": 0.36
+        "weight": 0.37
       },
       "CRSP": {
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 96102000.0,
-        "weight": 3.65
+        "weight": 3.66
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 836200000.0,
-        "weight": 31.79
+        "weight": 31.87
       }
     },
     "2026-10-13": {
@@ -65921,19 +66651,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1005227000.0,
-        "weight": 38.28
+        "weight": 38.34
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 290375282.28,
-        "weight": 11.06
+        "value": 288139361.99,
+        "weight": 10.99
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 338089969.76,
-        "weight": 12.88
+        "value": 336459604.35,
+        "weight": 12.83
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -65951,13 +66681,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 92790000.0,
-        "weight": 3.53
+        "weight": 3.54
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 836000000.0,
-        "weight": 31.84
+        "weight": 31.89
       }
     },
     "2026-10-14": {
@@ -65965,19 +66695,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 991533500.0,
-        "weight": 38.07
+        "weight": 38.09
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 290712057.39,
-        "weight": 11.16
+        "value": 286301440.7,
+        "weight": 11.0
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 334561584.62,
-        "weight": 12.84
+        "value": 337266838.48,
+        "weight": 12.96
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -66001,7 +66731,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 834680000.0,
-        "weight": 32.05
+        "weight": 32.07
       }
     },
     "2026-10-15": {
@@ -66014,14 +66744,14 @@
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 286509037.19,
-        "weight": 11.01
+        "value": 282715477.2,
+        "weight": 10.86
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 331761767.59,
-        "weight": 12.75
+        "value": 335672211.59,
+        "weight": 12.9
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -66053,19 +66783,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1063868500.0,
-        "weight": 40.22
+        "weight": 40.25
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 288251337.1,
-        "weight": 10.9
+        "value": 279307076.43,
+        "weight": 10.57
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 332046516.78,
-        "weight": 12.55
+        "value": 338937653.65,
+        "weight": 12.82
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -66089,7 +66819,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 802000000.0,
-        "weight": 30.32
+        "weight": 30.35
       }
     },
     "2026-10-19": {
@@ -66097,19 +66827,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1068475500.0,
-        "weight": 41.42
+        "weight": 41.41
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 286412701.57,
-        "weight": 11.1
+        "value": 278324193.01,
+        "weight": 10.79
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 332843163.02,
-        "weight": 12.9
+        "value": 341129315.17,
+        "weight": 13.22
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -66141,19 +66871,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1054289000.0,
-        "weight": 40.64
+        "weight": 40.59
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 282825344.51,
-        "weight": 10.9
+        "value": 276950980.2,
+        "weight": 10.66
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 331269451.66,
-        "weight": 12.77
+        "value": 340263161.06,
+        "weight": 13.1
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -66177,7 +66907,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 776600000.0,
-        "weight": 29.93
+        "weight": 29.9
       }
     },
     "2026-10-21": {
@@ -66185,19 +66915,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1091111000.0,
-        "weight": 41.54
+        "weight": 41.52
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 279415619.19,
-        "weight": 10.64
+        "value": 277576174.82,
+        "weight": 10.56
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 334492063.37,
-        "weight": 12.73
+        "value": 337805183.97,
+        "weight": 12.85
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -66221,7 +66951,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 770400000.0,
-        "weight": 29.33
+        "weight": 29.31
       }
     },
     "2026-10-22": {
@@ -66229,19 +66959,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1080137500.0,
-        "weight": 40.68
+        "weight": 40.63
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 278432353.8,
-        "weight": 10.49
+        "value": 277969395.64,
+        "weight": 10.46
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 336654978.52,
-        "weight": 12.68
+        "value": 340565359.36,
+        "weight": 12.81
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -66265,7 +66995,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 806880000.0,
-        "weight": 30.39
+        "weight": 30.35
       }
     },
     "2026-10-23": {
@@ -66273,19 +67003,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1110686500.0,
-        "weight": 41.8
+        "weight": 41.81
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 277058607.35,
-        "weight": 10.43
+        "value": 274416967.99,
+        "weight": 10.33
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 335800185.1,
-        "weight": 12.64
+        "value": 337487406.73,
+        "weight": 12.71
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -66309,7 +67039,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 784760000.0,
-        "weight": 29.53
+        "weight": 29.54
       }
     },
     "2026-10-26": {
@@ -66317,19 +67047,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1082441000.0,
-        "weight": 41.13
+        "weight": 41.18
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 277684044.92,
-        "weight": 10.55
+        "value": 270468333.14,
+        "weight": 10.29
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 333374447.44,
-        "weight": 12.67
+        "value": 337372277.91,
+        "weight": 12.84
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -66353,7 +67083,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 787000000.0,
-        "weight": 29.91
+        "weight": 29.94
       }
     },
     "2026-10-27": {
@@ -66361,25 +67091,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1087269000.0,
-        "weight": 41.07
+        "weight": 41.22
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 278077418.56,
-        "weight": 10.5
+        "value": 267305081.95,
+        "weight": 10.13
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 336098419.69,
-        "weight": 12.7
+        "value": 337582154.53,
+        "weight": 12.8
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 53728000.0,
-        "weight": 2.03
+        "weight": 2.04
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -66391,13 +67121,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 88218000.0,
-        "weight": 3.33
+        "weight": 3.34
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 795360000.0,
-        "weight": 30.05
+        "weight": 30.15
       }
     },
     "2026-10-28": {
@@ -66405,19 +67135,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1089623500.0,
-        "weight": 41.1
+        "weight": 41.18
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 274523610.38,
-        "weight": 10.35
+        "value": 264586954.66,
+        "weight": 10.0
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 333060838.25,
-        "weight": 12.56
+        "value": 337843877.0,
+        "weight": 12.77
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -66435,13 +67165,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 92646000.0,
-        "weight": 3.49
+        "weight": 3.5
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 794920000.0,
-        "weight": 29.98
+        "weight": 30.04
       }
     },
     "2026-10-29": {
@@ -66454,14 +67184,14 @@
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 270573441.03,
-        "weight": 10.19
+        "value": 262856268.32,
+        "weight": 9.9
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 332947219.49,
-        "weight": 12.54
+        "value": 340369007.05,
+        "weight": 12.83
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -66493,25 +67223,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1167645000.0,
-        "weight": 42.88
+        "weight": 42.72
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 267408960.56,
-        "weight": 9.82
+        "value": 265343843.9,
+        "weight": 9.71
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 333154343.31,
-        "weight": 12.23
+        "value": 345060298.97,
+        "weight": 12.63
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 62272000.0,
-        "weight": 2.29
+        "weight": 2.28
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -66523,13 +67253,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 97668000.0,
-        "weight": 3.59
+        "weight": 3.57
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 785680000.0,
-        "weight": 28.85
+        "weight": 28.75
       }
     },
     "2026-11-02": {
@@ -66537,25 +67267,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1204909000.0,
-        "weight": 44.65
+        "weight": 44.38
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 264689776.97,
-        "weight": 9.81
+        "value": 265051555.3,
+        "weight": 9.76
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 333412632.97,
-        "weight": 12.35
+        "value": 349092464.93,
+        "weight": 12.86
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 57776000.0,
-        "weight": 2.14
+        "weight": 2.13
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -66567,13 +67297,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 92556000.0,
-        "weight": 3.43
+        "weight": 3.41
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 736440000.0,
-        "weight": 27.29
+        "weight": 27.13
       }
     },
     "2026-11-03": {
@@ -66581,43 +67311,43 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1199341500.0,
-        "weight": 44.87
+        "weight": 44.6
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 262958418.05,
-        "weight": 9.84
+        "value": 267928505.35,
+        "weight": 9.96
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 335904642.78,
-        "weight": 12.57
+        "value": 347374191.41,
+        "weight": 12.92
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 62784000.0,
-        "weight": 2.35
+        "weight": 2.33
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
         "shares": 2200000,
         "value": 8426000.0,
-        "weight": 0.32
+        "weight": 0.31
       },
       "CRSP": {
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 89982000.0,
-        "weight": 3.37
+        "weight": 3.35
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 713360000.0,
-        "weight": 26.69
+        "weight": 26.53
       }
     },
     "2026-11-04": {
@@ -66625,25 +67355,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1197973000.0,
-        "weight": 44.94
+        "weight": 44.64
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 265446960.34,
-        "weight": 9.96
+        "value": 271788538.68,
+        "weight": 10.13
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 340534402.56,
-        "weight": 12.77
+        "value": 352148929.56,
+        "weight": 13.12
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 62240000.0,
-        "weight": 2.33
+        "weight": 2.32
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -66655,13 +67385,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 89982000.0,
-        "weight": 3.38
+        "weight": 3.35
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 701600000.0,
-        "weight": 26.32
+        "weight": 26.14
       }
     },
     "2026-11-05": {
@@ -66669,25 +67399,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1205291500.0,
-        "weight": 45.24
+        "weight": 45.01
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 265154558.16,
-        "weight": 9.95
+        "value": 268994835.81,
+        "weight": 10.04
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 344513681.63,
-        "weight": 12.93
+        "value": 354808187.17,
+        "weight": 13.25
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 60488000.0,
-        "weight": 2.27
+        "weight": 2.26
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -66699,13 +67429,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 93195000.0,
-        "weight": 3.5
+        "weight": 3.48
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 686800000.0,
-        "weight": 25.78
+        "weight": 25.64
       }
     },
     "2026-11-06": {
@@ -66713,25 +67443,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1160020500.0,
-        "weight": 45.63
+        "weight": 45.35
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 268032626.23,
-        "weight": 10.54
+        "value": 270507119.51,
+        "weight": 10.58
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 342817945.41,
-        "weight": 13.48
+        "value": 356046930.73,
+        "weight": 13.92
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 56344000.0,
-        "weight": 2.22
+        "weight": 2.2
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -66743,13 +67473,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 87408000.0,
-        "weight": 3.44
+        "weight": 3.42
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 619960000.0,
-        "weight": 24.39
+        "weight": 24.24
       }
     },
     "2026-11-09": {
@@ -66757,25 +67487,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1150900000.0,
-        "weight": 44.77
+        "weight": 44.66
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 271894159.62,
-        "weight": 10.58
+        "value": 272219229.16,
+        "weight": 10.56
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 347530056.91,
-        "weight": 13.52
+        "value": 353678301.64,
+        "weight": 13.72
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 60840000.0,
-        "weight": 2.37
+        "weight": 2.36
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -66787,13 +67517,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 90126000.0,
-        "weight": 3.51
+        "weight": 3.5
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 641520000.0,
-        "weight": 24.96
+        "weight": 24.89
       }
     },
     "2026-11-10": {
@@ -66801,25 +67531,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1200157500.0,
-        "weight": 45.08
+        "weight": 44.88
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 269099371.08,
-        "weight": 10.11
+        "value": 274948646.17,
+        "weight": 10.28
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 350154435.03,
-        "weight": 13.15
+        "value": 356032710.26,
+        "weight": 13.31
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 67552000.0,
-        "weight": 2.54
+        "weight": 2.53
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -66831,13 +67561,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 90072000.0,
-        "weight": 3.38
+        "weight": 3.37
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 676800000.0,
-        "weight": 25.42
+        "weight": 25.31
       }
     },
     "2026-11-11": {
@@ -66845,25 +67575,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1217446500.0,
-        "weight": 45.63
+        "weight": 45.43
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 270612242.48,
-        "weight": 10.14
+        "value": 272336987.39,
+        "weight": 10.16
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 351376930.93,
-        "weight": 13.17
+        "value": 361008499.91,
+        "weight": 13.47
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 64432000.0,
-        "weight": 2.41
+        "weight": 2.4
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -66875,13 +67605,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 81270000.0,
-        "weight": 3.05
+        "weight": 3.03
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 675280000.0,
-        "weight": 25.31
+        "weight": 25.2
       }
     },
     "2026-11-12": {
@@ -66889,25 +67619,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1221696500.0,
-        "weight": 45.48
+        "weight": 45.32
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 272325017.47,
-        "weight": 10.14
+        "value": 274243070.11,
+        "weight": 10.17
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 349039369.37,
-        "weight": 12.99
+        "value": 356197319.63,
+        "weight": 13.21
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 63544000.0,
-        "weight": 2.37
+        "weight": 2.36
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -66919,13 +67649,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 82350000.0,
-        "weight": 3.07
+        "weight": 3.06
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 689600000.0,
-        "weight": 25.67
+        "weight": 25.58
       }
     },
     "2026-11-13": {
@@ -66933,25 +67663,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1211717500.0,
-        "weight": 45.4
+        "weight": 45.45
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 275055495.17,
-        "weight": 10.3
+        "value": 270395334.11,
+        "weight": 10.14
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 351362896.98,
-        "weight": 13.16
+        "value": 352663256.89,
+        "weight": 13.23
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 60712000.0,
-        "weight": 2.27
+        "weight": 2.28
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -66963,13 +67693,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 76716000.0,
-        "weight": 2.87
+        "weight": 2.88
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 686320000.0,
-        "weight": 25.71
+        "weight": 25.74
       }
     },
     "2026-11-16": {
@@ -66977,19 +67707,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1226975000.0,
-        "weight": 45.99
+        "weight": 46.02
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 272442821.47,
-        "weight": 10.21
+        "value": 271710787.89,
+        "weight": 10.19
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 356273422.94,
-        "weight": 13.35
+        "value": 355017039.96,
+        "weight": 13.32
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -67013,7 +67743,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 671960000.0,
-        "weight": 25.19
+        "weight": 25.2
       }
     },
     "2026-11-17": {
@@ -67021,25 +67751,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1216919500.0,
-        "weight": 46.53
+        "weight": 46.38
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 274349644.92,
+        "value": 275225926.13,
         "weight": 10.49
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 351525347.3,
-        "weight": 13.44
+        "value": 359099954.02,
+        "weight": 13.69
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 51808000.0,
-        "weight": 1.98
+        "weight": 1.97
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -67051,13 +67781,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 72666000.0,
-        "weight": 2.78
+        "weight": 2.77
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 641560000.0,
-        "weight": 24.53
+        "weight": 24.45
       }
     },
     "2026-11-18": {
@@ -67065,25 +67795,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1203217500.0,
-        "weight": 46.69
+        "weight": 46.51
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 270500413.63,
-        "weight": 10.5
+        "value": 272785263.92,
+        "weight": 10.54
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 348037638.2,
-        "weight": 13.51
+        "value": 355805959.02,
+        "weight": 13.75
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 50744000.0,
-        "weight": 1.97
+        "weight": 1.96
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -67095,13 +67825,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 72270000.0,
-        "weight": 2.8
+        "weight": 2.79
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 626240000.0,
-        "weight": 24.3
+        "weight": 24.21
       }
     },
     "2026-11-19": {
@@ -67109,19 +67839,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1175337500.0,
-        "weight": 46.03
+        "weight": 45.99
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 271816378.61,
-        "weight": 10.64
+        "value": 269388166.15,
+        "weight": 10.54
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 350360548.46,
-        "weight": 13.72
+        "value": 354631992.15,
+        "weight": 13.88
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -67145,7 +67875,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 626680000.0,
-        "weight": 24.54
+        "weight": 24.52
       }
     },
     "2026-11-20": {
@@ -67153,25 +67883,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1148452000.0,
-        "weight": 45.63
+        "weight": 45.77
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 275332882.89,
-        "weight": 10.94
+        "value": 268769352.88,
+        "weight": 10.71
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 354389910.01,
+        "value": 353358093.22,
         "weight": 14.08
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 47688000.0,
-        "weight": 1.89
+        "weight": 1.9
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -67183,13 +67913,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 70074000.0,
-        "weight": 2.78
+        "weight": 2.79
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 614720000.0,
-        "weight": 24.43
+        "weight": 24.5
       }
     },
     "2026-11-23": {
@@ -67197,25 +67927,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1145043500.0,
-        "weight": 46.51
+        "weight": 46.47
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 272891272.21,
-        "weight": 11.08
+        "value": 271357432.15,
+        "weight": 11.01
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 351139119.86,
-        "weight": 14.26
+        "value": 354555792.74,
+        "weight": 14.39
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 43232000.0,
-        "weight": 1.76
+        "weight": 1.75
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -67233,7 +67963,7 @@
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 573960000.0,
-        "weight": 23.31
+        "weight": 23.29
       }
     },
     "2026-11-24": {
@@ -67241,25 +67971,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1159910000.0,
-        "weight": 45.55
+        "weight": 45.33
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 269492854.27,
-        "weight": 10.58
+        "value": 273830701.5,
+        "weight": 10.7
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 349980551.03,
-        "weight": 13.75
+        "value": 358410694.14,
+        "weight": 14.01
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 45632000.0,
-        "weight": 1.79
+        "weight": 1.78
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -67271,13 +68001,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 77904000.0,
-        "weight": 3.06
+        "weight": 3.04
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 637440000.0,
-        "weight": 25.03
+        "weight": 24.91
       }
     },
     "2026-11-25": {
@@ -67285,25 +68015,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1196451500.0,
-        "weight": 46.23
+        "weight": 45.93
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 268873800.53,
-        "weight": 10.39
+        "value": 276009548.63,
+        "weight": 10.6
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 348723360.88,
-        "weight": 13.48
+        "value": 358558907.32,
+        "weight": 13.76
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 43864000.0,
-        "weight": 1.69
+        "weight": 1.68
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -67315,13 +68045,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 79380000.0,
-        "weight": 3.07
+        "weight": 3.05
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 644720000.0,
-        "weight": 24.91
+        "weight": 24.75
       }
     },
     "2026-11-27": {
@@ -67329,19 +68059,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1183387000.0,
-        "weight": 45.77
+        "weight": 45.55
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 271462885.56,
-        "weight": 10.5
+        "value": 275257761.16,
+        "weight": 10.59
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 349905351.08,
-        "weight": 13.53
+        "value": 358947344.64,
+        "weight": 13.82
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -67359,13 +68089,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 76608000.0,
-        "weight": 2.96
+        "weight": 2.95
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 654360000.0,
-        "weight": 25.31
+        "weight": 25.19
       }
     },
     "2026-11-30": {
@@ -67373,19 +68103,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1183523000.0,
-        "weight": 45.06
+        "weight": 44.92
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 273937116.06,
+        "value": 274927116.03,
         "weight": 10.43
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 353709690.63,
-        "weight": 13.47
+        "value": 360764709.82,
+        "weight": 13.69
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -67403,13 +68133,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 76266000.0,
-        "weight": 2.9
+        "weight": 2.89
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 688680000.0,
-        "weight": 26.22
+        "weight": 26.14
       }
     },
     "2026-12-04": {
@@ -67417,25 +68147,25 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1182307500.0,
-        "weight": 44.06
+        "weight": 43.89
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 276116809.91,
-        "weight": 10.29
+        "value": 277831568.88,
+        "weight": 10.31
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 353855959.81,
-        "weight": 13.19
+        "value": 362669781.55,
+        "weight": 13.46
       },
       "TEM": {
         "company": "Tempus AI Inc",
         "shares": 800000,
         "value": 51288000.0,
-        "weight": 1.91
+        "weight": 1.9
       },
       "RXRX": {
         "company": "Recursion Pharmaceuticals",
@@ -67447,13 +68177,13 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 85086000.0,
-        "weight": 3.17
+        "weight": 3.16
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 727080000.0,
-        "weight": 27.1
+        "weight": 26.99
       }
     },
     "2026-12-07": {
@@ -67461,19 +68191,19 @@
         "company": "Eli Lilly & Co",
         "shares": 850000,
         "value": 1210459500.0,
-        "weight": 44.96
+        "weight": 44.8
       },
       "VRTX": {
         "company": "Vertex Pharmaceuticals Inc",
         "shares": 650000,
-        "value": 275364730.3,
-        "weight": 10.23
+        "value": 275784217.64,
+        "weight": 10.21
       },
       "REGN": {
         "company": "Regeneron Pharmaceuticals",
         "shares": 320000,
-        "value": 354239302.3,
-        "weight": 13.16
+        "value": 363369663.51,
+        "weight": 13.45
       },
       "TEM": {
         "company": "Tempus AI Inc",
@@ -67491,13 +68221,57 @@
         "company": "CRISPR Therapeutics AG",
         "shares": 1800000,
         "value": 83214000.0,
-        "weight": 3.09
+        "weight": 3.08
       },
       "PLTR": {
         "company": "Palantir Technologies Inc",
         "shares": 4000000,
         "value": 711680000.0,
-        "weight": 26.43
+        "weight": 26.34
+      }
+    },
+    "2026-12-08": {
+      "LLY": {
+        "company": "Eli Lilly & Co",
+        "shares": 850000,
+        "value": 1214259000.0,
+        "weight": 45.0
+      },
+      "VRTX": {
+        "company": "Vertex Pharmaceuticals Inc",
+        "shares": 650000,
+        "value": 275417545.58,
+        "weight": 10.21
+      },
+      "REGN": {
+        "company": "Regeneron Pharmaceuticals",
+        "shares": 320000,
+        "value": 359260075.31,
+        "weight": 13.31
+      },
+      "TEM": {
+        "company": "Tempus AI Inc",
+        "shares": 800000,
+        "value": 49136000.0,
+        "weight": 1.82
+      },
+      "RXRX": {
+        "company": "Recursion Pharmaceuticals",
+        "shares": 2200000,
+        "value": 6842000.0,
+        "weight": 0.25
+      },
+      "CRSP": {
+        "company": "CRISPR Therapeutics AG",
+        "shares": 1800000,
+        "value": 83016000.0,
+        "weight": 3.08
+      },
+      "PLTR": {
+        "company": "Palantir Technologies Inc",
+        "shares": 4000000,
+        "value": 710240000.0,
+        "weight": 26.32
       }
     }
   }
