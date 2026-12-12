@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 11:42:53",
+  "last_updated": "2026-12-12 11:56:15",
   "available_funds": [
     "ARKK",
     "ARKG",
@@ -19169,16 +19169,16 @@
             "weight_diff": -0.24
           },
           {
-            "sector": "自動化測試設備",
-            "weight_today": 3.19,
-            "weight_prev": 3.36,
-            "weight_diff": -0.17
-          },
-          {
             "sector": "無人防務系統",
             "weight_today": 5.36,
             "weight_prev": 5.19,
             "weight_diff": 0.17
+          },
+          {
+            "sector": "自動化測試設備",
+            "weight_today": 3.19,
+            "weight_prev": 3.36,
+            "weight_diff": -0.17
           },
           {
             "sector": "無人航空載具",
