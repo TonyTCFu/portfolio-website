@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 05:52:31",
+  "last_updated": "2026-12-18 01:39:35",
   "available_funds": [
     "ARKK",
     "ARKG",
@@ -3963,16 +3963,16 @@
             "weight_diff": -0.22
           },
           {
-            "sector": "數字資產交易",
-            "weight_today": 3.0,
-            "weight_prev": 3.2,
-            "weight_diff": -0.2
-          },
-          {
             "sector": "基因技術與癌症診斷",
             "weight_today": 5.09,
             "weight_prev": 4.89,
             "weight_diff": 0.2
+          },
+          {
+            "sector": "數字資產交易",
+            "weight_today": 3.0,
+            "weight_prev": 3.2,
+            "weight_diff": -0.2
           }
         ],
         "narrative": "今日組合權重向【其他高科技創新】板塊偏離 +0.96%。 主要增倉標的包括 ABSI；同時對 NVDA, SHOP, META 進行了減倉或利潤鎖定。"
@@ -25957,16 +25957,16 @@
         ],
         "sector_shifts": [
           {
-            "sector": "代謝與慢性病藥物",
-            "weight_today": 43.18,
-            "weight_prev": 43.85,
-            "weight_diff": -0.67
-          },
-          {
             "sector": "AI 數據決策平台",
             "weight_today": 27.93,
             "weight_prev": 27.26,
             "weight_diff": 0.67
+          },
+          {
+            "sector": "代謝與慢性病藥物",
+            "weight_today": 43.18,
+            "weight_prev": 43.85,
+            "weight_diff": -0.67
           },
           {
             "sector": "基因技術與癌症診斷",
@@ -25987,7 +25987,7 @@
             "weight_diff": -0.04
           }
         ],
-        "narrative": "今日板塊權重保持相對穩定，無劇烈板塊輪動。 "
+        "narrative": "今日組合權重向【AI 數據決策平台】板塊偏離 +0.67%。 "
       }
     }
   },
