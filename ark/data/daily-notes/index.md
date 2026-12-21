@@ -9,6 +9,7 @@ description: "Index of ARK & Global Top Funds Daily Tracker notes"
 
 ## Daily Reports
 
+- [2026-12-21](2026-12-21.md)
 - [2026-12-18](2026-12-18.md)
 - [2026-12-17](2026-12-17.md)
 - [2026-12-16](2026-12-16.md)
