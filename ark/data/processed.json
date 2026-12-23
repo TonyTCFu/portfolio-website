@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 05:34:38",
+  "last_updated": "2026-12-23 02:46:32",
   "available_funds": [
     "ARKK",
     "ARKG",
@@ -7018,10 +7018,10 @@
             "weight_diff": -0.1
           },
           {
-            "sector": "基因檢測與篩查",
-            "weight_today": 4.3,
-            "weight_prev": 4.22,
-            "weight_diff": 0.08
+            "sector": "代謝與慢性病藥物",
+            "weight_today": 3.84,
+            "weight_prev": 3.92,
+            "weight_diff": -0.08
           }
         ],
         "narrative": "今日板塊權重保持相對穩定，無劇烈板塊輪動。 "
