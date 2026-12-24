@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 05:42:56",
+  "last_updated": "2026-12-24 02:52:40",
   "available_funds": [
     "ARKK",
     "ARKG",
@@ -3609,12 +3609,6 @@
             "weight_diff": 0.29
           },
           {
-            "sector": "電子商務基礎設施",
-            "weight_today": 3.14,
-            "weight_prev": 3.03,
-            "weight_diff": 0.11
-          },
-          {
             "sector": "基因技術與癌症診斷",
             "weight_today": 5.58,
             "weight_prev": 5.69,
@@ -3625,6 +3619,12 @@
             "weight_today": 3.63,
             "weight_prev": 3.74,
             "weight_diff": -0.11
+          },
+          {
+            "sector": "電子商務基礎設施",
+            "weight_today": 3.14,
+            "weight_prev": 3.03,
+            "weight_diff": 0.11
           }
         ],
         "narrative": "今日板塊權重保持相對穩定，無劇烈板塊輪動。 主要增倉標的包括 ACHR；"
@@ -18823,15 +18823,15 @@
             "weight_diff": -0.28
           },
           {
-            "sector": "AI 晶片與加速計算",
-            "weight_today": 6.66,
-            "weight_prev": 6.87,
-            "weight_diff": -0.21
-          },
-          {
             "sector": "自動化測試設備",
             "weight_today": 3.15,
             "weight_prev": 3.36,
+            "weight_diff": -0.21
+          },
+          {
+            "sector": "AI 晶片與加速計算",
+            "weight_today": 6.66,
+            "weight_prev": 6.87,
             "weight_diff": -0.21
           },
           {
