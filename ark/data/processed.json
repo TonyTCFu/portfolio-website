@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 05:11:56",
+  "last_updated": "2026-12-30 02:55:33",
   "available_funds": [
     "ARKK",
     "ARKG",
@@ -6602,28 +6602,28 @@
             "weight_diff": -0.1
           },
           {
-            "sector": "代謝與慢性病藥物",
-            "weight_today": 4.16,
-            "weight_prev": 4.12,
-            "weight_diff": 0.04
-          },
-          {
             "sector": "AI 藥物研發",
             "weight_today": 2.19,
             "weight_prev": 2.23,
             "weight_diff": -0.04
           },
           {
-            "sector": "計算物理與藥物模擬",
-            "weight_today": 2.51,
-            "weight_prev": 2.48,
-            "weight_diff": 0.03
+            "sector": "代謝與慢性病藥物",
+            "weight_today": 4.16,
+            "weight_prev": 4.12,
+            "weight_diff": 0.04
           },
           {
             "sector": "基因檢測與篩查",
             "weight_today": 4.31,
             "weight_prev": 4.34,
             "weight_diff": -0.03
+          },
+          {
+            "sector": "基因編輯與細胞治療",
+            "weight_today": 10.17,
+            "weight_prev": 10.14,
+            "weight_diff": 0.03
           }
         ],
         "narrative": "今日板塊權重保持相對穩定，無劇烈板塊輪動。 "
