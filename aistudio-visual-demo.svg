@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <defs>
+    <linearGradient id="asBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a15" />
+      <stop offset="50%" stop-color="#0e1629" />
+      <stop offset="100%" stop-color="#1e1035" />
+    </linearGradient>
+    <linearGradient id="stageLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d2ff" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+    <linearGradient id="frame1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c4a6e" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="frame2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81" />
+      <stop offset="100%" stop-color="#581c87" />
+    </linearGradient>
+    <linearGradient id="frame3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4c1d95" />
+      <stop offset="100%" stop-color="#831843" />
+    </linearGradient>
+    <linearGradient id="frame4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#0e7490" />
+    </linearGradient>
+    <pattern id="asGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255,255,255,0.032)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="600" height="360" fill="url(#asBg)" />
+  <rect width="600" height="360" fill="url(#asGrid)" />
+
+  <!-- Ambient Glows -->
+  <circle cx="95" cy="90" r="120" fill="#00d2ff" opacity="0.14" filter="blur(55px)" />
+  <circle cx="515" cy="240" r="135" fill="#d946ef" opacity="0.16" filter="blur(60px)" />
+
+  <!-- Outer Frame -->
+  <rect x="24" y="22" width="552" height="316" rx="16" fill="rgba(15,23,42,0.72)" stroke="rgba(255,255,255,0.1)" stroke-width="1.2" />
+
+  <!-- Top Bar -->
+  <path d="M24 38 A16 16 0 0 1 40 22 H560 A16 16 0 0 1 576 38 V58 H24 Z" fill="rgba(255,255,255,0.04)" />
+  <line x1="24" y1="58" x2="576" y2="58" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+  <circle cx="46" cy="40" r="5" fill="#00d2ff" />
+  <circle cx="64" cy="40" r="5" fill="#8b5cf6" />
+  <circle cx="82" cy="40" r="5" fill="#d946ef" />
+  <text x="104" y="44" fill="#cbd5e1" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="11.2" font-weight="600">
+    AI Visual &amp; Animation Studio // Multimodal Pipeline
+  </text>
+
+  <!-- Connector Line Across 4 Stages -->
+  <line x1="102" y1="138" x2="498" y2="138" stroke="url(#stageLine)" stroke-width="2.5" stroke-dasharray="6 4" opacity="0.85" />
+
+  <!-- Stage 1: Google AI Studio -->
+  <g transform="translate(42, 84)">
+    <rect width="120" height="108" rx="12" fill="rgba(15,23,42,0.92)" stroke="rgba(0,210,255,0.45)" stroke-width="1.3" />
+    <circle cx="60" cy="30" r="14" fill="rgba(0,210,255,0.14)" />
+    <path d="M60 20 l2.6 7.4 L70 30 l-7.4 2.6 L60 40 l-2.6-7.4 L50 30 l7.4-2.6 z" fill="#00d2ff" />
+    <text x="60" y="62" fill="#f8fafc" font-family="'Quicksand', -apple-system, sans-serif" font-size="11.8" font-weight="800" text-anchor="middle">
+      Google AI Studio
+    </text>
+    <text x="60" y="80" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" text-anchor="middle">
+      Prompt &amp; Multimodal
+    </text>
+    <text x="60" y="94" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.2" text-anchor="middle">
+      Core
+    </text>
+  </g>
+
+  <!-- Stage 2: Flow -->
+  <g transform="translate(174, 84)">
+    <rect width="120" height="108" rx="12" fill="rgba(15,23,42,0.92)" stroke="rgba(99,102,241,0.5)" stroke-width="1.3" />
+    <circle cx="60" cy="30" r="14" fill="rgba(99,102,241,0.18)" />
+    <path d="M51 32 c4-6 8 6 12 0 s6-6 8-2" fill="none" stroke="#818cf8" stroke-width="2.2" stroke-linecap="round" />
+    <text x="60" y="62" fill="#f8fafc" font-family="'Quicksand', -apple-system, sans-serif" font-size="12.5" font-weight="800" text-anchor="middle">
+      Flow
+    </text>
+    <text x="60" y="80" fill="#a5b4fc" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" text-anchor="middle">
+      Storyboard &amp; Scene
+    </text>
+    <text x="60" y="94" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.2" text-anchor="middle">
+      Motion
+    </text>
+  </g>
+
+  <!-- Stage 3: Kaggle / Colab -->
+  <g transform="translate(306, 84)">
+    <rect width="120" height="108" rx="12" fill="rgba(15,23,42,0.92)" stroke="rgba(168,85,247,0.5)" stroke-width="1.3" />
+    <circle cx="60" cy="30" r="14" fill="rgba(168,85,247,0.18)" />
+    <rect x="52" y="22" width="16" height="16" rx="3" fill="none" stroke="#c084fc" stroke-width="1.8" />
+    <path d="M56 26 h8 M56 30 h8 M56 34 h5" stroke="#c084fc" stroke-width="1.5" stroke-linecap="round" />
+    <text x="60" y="62" fill="#f8fafc" font-family="'Quicksand', -apple-system, sans-serif" font-size="12" font-weight="800" text-anchor="middle">
+      Kaggle / Colab
+    </text>
+    <text x="60" y="80" fill="#d8b4fe" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" text-anchor="middle">
+      Cloud GPU T4/L4/A100
+    </text>
+    <text x="60" y="94" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.2" text-anchor="middle">
+      Render
+    </text>
+  </g>
+
+  <!-- Stage 4: Image & Animation -->
+  <g transform="translate(438, 84)">
+    <rect width="120" height="108" rx="12" fill="rgba(15,23,42,0.92)" stroke="rgba(217,70,239,0.5)" stroke-width="1.3" />
+    <circle cx="60" cy="30" r="14" fill="rgba(217,70,239,0.18)" />
+    <polygon points="56,23 68,30 56,37" fill="#e879f9" />
+    <text x="60" y="62" fill="#f8fafc" font-family="'Quicksand', -apple-system, sans-serif" font-size="11.5" font-weight="800" text-anchor="middle">
+      Image &amp; Animation
+    </text>
+    <text x="60" y="80" fill="#f0abfc" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" text-anchor="middle">
+      Visuals &amp; AI MV
+    </text>
+    <text x="60" y="94" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.2" text-anchor="middle">
+      Output
+    </text>
+  </g>
+
+  <!-- Arrowheads -->
+  <polygon points="168,138 161,134 161,142" fill="#38bdf8" />
+  <polygon points="300,138 293,134 293,142" fill="#8b5cf6" />
+  <polygon points="432,138 425,134 425,142" fill="#d946ef" />
+
+  <!-- Storyboard Filmstrip Section -->
+  <g transform="translate(42, 214)">
+    <text x="0" y="0" fill="#94a3b8" font-family="'SF Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.2">
+      16:9 STORYBOARD FRAMES
+    </text>
+    <line x1="156" y1="-3" x2="516" y2="-3" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+
+    <!-- Filmstrip Frame 1 -->
+    <g transform="translate(0, 14)">
+      <rect width="120" height="68" rx="7" fill="url(#frame1)" stroke="rgba(0,210,255,0.35)" stroke-width="1" />
+      <circle cx="92" cy="20" r="9" fill="#00d2ff" opacity="0.55" />
+      <path d="M0 50 Q 32 34, 62 46 T 120 42 V68 H0 Z" fill="rgba(7,11,22,0.55)" />
+      <text x="8" y="15" fill="#e0f2fe" font-family="'SF Mono', monospace" font-size="8.5">S01</text>
+    </g>
+
+    <!-- Filmstrip Frame 2 -->
+    <g transform="translate(132, 14)">
+      <rect width="120" height="68" rx="7" fill="url(#frame2)" stroke="rgba(129,140,248,0.4)" stroke-width="1" />
+      <path d="M0 44 C 28 24, 52 54, 82 32 S 108 26, 120 34" fill="none" stroke="#a5b4fc" stroke-width="2" opacity="0.7" />
+      <circle cx="82" cy="32" r="4" fill="#00d2ff" />
+      <path d="M0 54 H120 V68 H0 Z" fill="rgba(7,11,22,0.48)" />
+      <text x="8" y="15" fill="#e0e7ff" font-family="'SF Mono', monospace" font-size="8.5">S02</text>
+    </g>
+
+    <!-- Filmstrip Frame 3 -->
+    <g transform="translate(264, 14)">
+      <rect width="120" height="68" rx="7" fill="url(#frame3)" stroke="rgba(217,70,239,0.45)" stroke-width="1" />
+      <circle cx="42" cy="36" r="14" fill="#d946ef" opacity="0.45" />
+      <circle cx="42" cy="36" r="6" fill="#fae8ff" opacity="0.85" />
+      <path d="M0 52 L38 40 L74 50 L120 34 V68 H0 Z" fill="rgba(7,11,22,0.5)" />
+      <text x="8" y="15" fill="#fae8ff" font-family="'SF Mono', monospace" font-size="8.5">S03</text>
+    </g>
+
+    <!-- Filmstrip Frame 4 -->
+    <g transform="translate(396, 14)">
+      <rect width="120" height="68" rx="7" fill="url(#frame4)" stroke="rgba(45,212,191,0.45)" stroke-width="1" />
+      <rect x="28" y="20" width="64" height="28" rx="4" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="1.2" />
+      <polygon points="56,28 67,34 56,40" fill="#5eead4" />
+      <text x="8" y="15" fill="#ccfbf1" font-family="'SF Mono', monospace" font-size="8.5">OUT</text>
+    </g>
+
+    <!-- Bottom Timeline Progress -->
+    <rect x="0" y="94" width="516" height="4" rx="2" fill="rgba(255,255,255,0.08)" />
+    <rect x="0" y="94" width="388" height="4" rx="2" fill="url(#stageLine)" />
+  </g>
+</svg>

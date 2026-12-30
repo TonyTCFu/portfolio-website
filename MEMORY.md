@@ -23,6 +23,13 @@ This document records architectural decisions, major design iterations, and main
     * English branding established as `Tony's Lab`.
     * Kept section evergreen by intentionally removing hard-coded episode lists, directing listeners seamlessly to Apple Podcasts, Spotify, 小宇宙, and 喜马拉雅.
   * **Contact & Social**: Email, locations (Shanghai & Taipei), direct feedback form.
+* **2026-12-31 Portfolio Refresh (Deployed via origin/main)**:
+  * **Hero**: Refreshed cover positioning, bilingual intro, and 4 quick anchor pills (`.hero-highlights`) spanning Podcast, Suno AI Music, Self-Hosted VPS, and Google AI Studio / Flow / Kaggle / Colab; updated `.hero-section` to `min-height: 100vh` with generous padding to prevent clipping/overlap.
+  * **About & Toolkit**: Updated narrative, `2026 - Present` timeline item, and toolkit tags with `Google AI Studio`, `Suno AI`, `Flow`, `Kaggle`, `Google Colab`, and `VPS (Virtual Private Server)` (corrected from informal "virtual personal server").
+  * **Projects**: Added 2 standard cards (`Self-Hosted VPS Automation Nodes` with `vps-pipeline-demo.svg` and `Google AI Studio & Cloud GPU Visual Pipeline` with `aistudio-visual-demo.svg`) for a balanced 3×2 grid above the full-width GrokBot card.
+  * **Podcast (`Tony的跨界笔记 / Tony's Lab`)**: Added milestone metrics (`22` full episodes, `3` minisodes, `4` platforms) while preserving the evergreen policy (no hard-coded episode list).
+  * **Music Section (`#music`)**: Added dedicated Suno AI original album release section with custom `music-cover.svg` and 5 platform cards (`QQ音乐`, `Spotify`, `抖音`, `网易云音乐`, `KKBOX`); links currently point to official platform homepages pending verified artist/album deep URLs.
+  * **Nav & Light Mode**: Added `#music` nav link (`6` items, `white-space: nowrap`, tightened responsive gap) and `[data-theme="light"]` subtle backgrounds for `.platform-card` and `.podcast-stat-item`.
 
 ---
 
@@ -31,3 +38,4 @@ This document records architectural decisions, major design iterations, and main
 * Static files are deployed via Git push to `origin/main` (`TonyTCFu/portfolio-website`).
 * Cloudflare Pages handles automated continuous deployment.
 * Asset caching: Use cache-busting query strings (e.g. `?v=YYYYMMDDHHMMSS`) on CSS and JS references when publishing updates.
+* Background dashboard sync (~every 30 min) commits and pushes `index.html` directly; always commit and push paired CSS/asset edits promptly together with `index.html` to avoid partial deployments.

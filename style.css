@@ -332,7 +332,7 @@ h1, h2, h3, h4, h5, h6 {
 .nav-menu {
     display: flex;
     align-items: center;
-    gap: 2.5rem;
+    gap: 1.85rem;
 }
 
 .nav-link {
@@ -342,7 +342,17 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 0.95rem;
     position: relative;
     padding: 0.5rem 0;
+    white-space: nowrap;
     transition: color var(--transition-fast);
+}
+
+@media (max-width: 1080px) {
+    .nav-menu {
+        gap: 1.15rem;
+    }
+    .nav-link {
+        font-size: 0.88rem;
+    }
 }
 
 .nav-link:hover, .nav-link.active {
@@ -443,34 +453,35 @@ h1, h2, h3, h4, h5, h6 {
    ========================================================================== */
 .hero-section {
     position: relative;
-    height: 100vh;
+    min-height: 100vh;
     display: flex;
     align-items: center;
-    padding-top: var(--header-height);
+    padding: calc(var(--header-height) + 1.25rem) 0 4.5rem;
 }
 
 .hero-content {
-    max-width: 800px;
+    max-width: 860px;
 }
 
 .hero-badge {
     display: inline-block;
-    padding: 0.5rem 1rem;
+    padding: 0.45rem 0.95rem;
     border-radius: 50px;
     background-color: var(--card-border);
     border: 1px solid var(--card-border);
     font-size: 0.8rem;
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 0.15em;
+    letter-spacing: 0.12em;
+    line-height: 1.5;
     color: var(--primary-color);
-    margin-bottom: 2rem;
+    margin-bottom: 1.25rem;
 }
 
 .hero-title {
     font-size: clamp(3rem, 6vw, 5rem);
     font-weight: 800;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.1rem;
     line-height: 1.1;
 }
 
@@ -487,11 +498,42 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .hero-description {
-    font-size: clamp(1.1rem, 2vw, 1.25rem);
+    font-size: clamp(1rem, 1.45vw, 1.1rem);
     color: var(--text-secondary);
-    margin-bottom: 3rem;
-    max-width: 650px;
-    line-height: 1.7;
+    margin-bottom: 1.5rem;
+    max-width: 800px;
+    line-height: 1.65;
+}
+
+.hero-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-bottom: 1.75rem;
+}
+
+.hero-highlight-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.45rem 0.9rem;
+    border-radius: 999px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    color: var(--text-primary);
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: transform var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.hero-highlight-pill:hover {
+    transform: translateY(-2px);
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    box-shadow: 0 4px 16px var(--primary-glow);
 }
 
 .hero-actions {
@@ -502,7 +544,7 @@ h1, h2, h3, h4, h5, h6 {
 /* Scroll Down Indicator */
 .scroll-down {
     position: absolute;
-    bottom: 2.5rem;
+    bottom: 1.5rem;
     left: 50%;
     transform: translateX(-50%);
     cursor: pointer;
@@ -922,6 +964,40 @@ h1, h2, h3, h4, h5, h6 {
     margin-bottom: 1.25rem;
 }
 
+.podcast-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    margin-bottom: 1.5rem;
+}
+
+.podcast-stat-item {
+    display: flex;
+    flex-direction: column;
+    padding: 0.65rem 1.1rem;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--card-border);
+    min-width: 126px;
+}
+
+[data-theme="light"] .podcast-stat-item {
+    background: rgba(15, 23, 42, 0.03);
+}
+
+.podcast-stat-num {
+    font-size: 1.55rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.podcast-stat-label {
+    font-size: 0.76rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+    margin-top: 0.25rem;
+}
+
 .podcast-desc-text {
     font-size: 1rem;
     color: var(--text-secondary);
@@ -979,9 +1055,17 @@ h1, h2, h3, h4, h5, h6 {
     transition: transform var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast);
 }
 
+[data-theme="light"] .platform-card {
+    background: rgba(15, 23, 42, 0.03);
+}
+
 .platform-card:hover {
     transform: translateY(-3px);
     background: rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="light"] .platform-card:hover {
+    background: rgba(15, 23, 42, 0.06);
 }
 
 .platform-card.apple-podcasts:hover {
@@ -1002,6 +1086,53 @@ h1, h2, h3, h4, h5, h6 {
 .platform-card.ximalaya:hover {
     border-color: #F86442;
     box-shadow: 0 4px 15px rgba(248, 100, 66, 0.2);
+}
+
+.platform-card.qq-music:hover {
+    border-color: #31C27C;
+    box-shadow: 0 4px 15px rgba(49, 194, 124, 0.22);
+}
+
+.platform-card.douyin:hover {
+    border-color: #FE2C55;
+    box-shadow: 0 4px 15px rgba(254, 44, 85, 0.22);
+}
+
+.platform-card.netease-music:hover {
+    border-color: #E60026;
+    box-shadow: 0 4px 15px rgba(230, 0, 38, 0.22);
+}
+
+.platform-card.kkbox:hover {
+    border-color: #09CEF6;
+    box-shadow: 0 4px 15px rgba(9, 206, 246, 0.22);
+}
+
+.music-section {
+    position: relative;
+}
+
+.music-wrapper {
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 24px;
+    padding: 3rem;
+    box-shadow: var(--shadow-md);
+    position: relative;
+    overflow: hidden;
+    transition: border-color var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.music-wrapper:hover {
+    border-color: var(--secondary-color);
+    box-shadow: 0 16px 40px rgba(217, 70, 239, 0.10);
+}
+
+.music-platforms-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
 }
 
 .platform-icon {
@@ -1059,16 +1190,19 @@ h1, h2, h3, h4, h5, h6 {
         grid-template-columns: 1fr;
         gap: 2.5rem;
     }
-    .podcast-platforms-grid {
+    .podcast-platforms-grid,
+    .music-platforms-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media (max-width: 576px) {
-    .podcast-wrapper {
+    .podcast-wrapper,
+    .music-wrapper {
         padding: 1.75rem;
     }
-    .podcast-platforms-grid {
+    .podcast-platforms-grid,
+    .music-platforms-grid {
         grid-template-columns: 1fr;
     }
 }
