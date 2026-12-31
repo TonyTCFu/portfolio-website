@@ -35,6 +35,7 @@ This document records architectural decisions, major design iterations, and main
   * **Evergreen Podcast & Video Podcast**: Removed hardcoded episode counts (`22` / `3 Minisode`) and `.podcast-stats`; upgraded `#podcast` to Audio & Video Podcast with **YouTube** added alongside **Spotify** (5 platforms in a 3+2 grid).
   * **Tools & Music Alignment**: Removed `Claude Code`, `Open Claw` scraper, `Hermes`, and `Suno` mentions; standardized music branding to `AI 作曲` / `Original AI Music`; highlighted `Muse` (deep mastery), `ChatGPT Dots`, and `Gemini` alongside `Codex`, `Antigravity`, and `Grok Bot`.
   * **Uniform 4×2 Projects Grid**: Removed GrokBot `featured-full` span so all 8 project cards share identical 2-column small-card dimensions (`dashboard-demo.gif`, `grokbot-demo.gif`, `agents-muse-dots-demo.svg`, `wiki-demo-v4.gif`, `vps-pipeline-demo.svg`, `aistudio-visual-demo.svg`, `videopodcast-demo.svg`, `ai-music-demo.svg`).
+  * **Full Bilingual Parity**: Completed Chinese-English parity across all Hero highlight pills, toolkit skill tags, project tags, Podcast/Music badges, taglines, focus chips, platform subtitles, and search tips.
 
 ---
 
