@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <defs>
+    <linearGradient id="amBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b16" />
+      <stop offset="52%" stop-color="#13132b" />
+      <stop offset="100%" stop-color="#251038" />
+    </linearGradient>
+    <linearGradient id="amGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d946ef" />
+      <stop offset="50%" stop-color="#f43f5e" />
+      <stop offset="100%" stop-color="#00d2ff" />
+    </linearGradient>
+    <radialGradient id="amVinyl" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="55%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#020617" />
+    </radialGradient>
+    <radialGradient id="amLabel" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#d946ef" />
+      <stop offset="55%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#00d2ff" />
+    </radialGradient>
+    <pattern id="amGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255,255,255,0.032)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="600" height="360" fill="url(#amBg)" />
+  <rect width="600" height="360" fill="url(#amGrid)" />
+
+  <!-- Glows -->
+  <circle cx="130" cy="175" r="130" fill="#d946ef" opacity="0.16" filter="blur(60px)" />
+  <circle cx="475" cy="165" r="130" fill="#00d2ff" opacity="0.14" filter="blur(58px)" />
+
+  <!-- Outer Frame -->
+  <rect x="24" y="22" width="552" height="316" rx="16" fill="rgba(15,23,42,0.72)" stroke="rgba(255,255,255,0.1)" stroke-width="1.2" />
+
+  <!-- Top Bar -->
+  <path d="M24 38 A16 16 0 0 1 40 22 H560 A16 16 0 0 1 576 38 V58 H24 Z" fill="rgba(255,255,255,0.04)" />
+  <line x1="24" y1="58" x2="576" y2="58" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+  <circle cx="46" cy="40" r="5" fill="#f43f5e" opacity="0.85" />
+  <circle cx="64" cy="40" r="5" fill="#f59e0b" opacity="0.85" />
+  <circle cx="82" cy="40" r="5" fill="#22c55e" opacity="0.85" />
+  <text x="104" y="44" fill="#cbd5e1" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="11.2" font-weight="600">
+    ai-music-studio // Original Album Releases
+  </text>
+
+  <!-- LIVE Pill -->
+  <rect x="494" y="29" width="64" height="22" rx="11" fill="rgba(217,70,239,0.15)" stroke="rgba(217,70,239,0.48)" stroke-width="1" />
+  <circle cx="508" cy="40" r="3.5" fill="#d946ef" />
+  <text x="518" y="44" fill="#f5d0fe" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="10" font-weight="700">
+    LIVE
+  </text>
+
+  <!-- Left Neon Vinyl -->
+  <g transform="translate(132, 178)">
+    <circle r="76" fill="none" stroke="url(#amGrad)" stroke-width="1.5" opacity="0.38" stroke-dasharray="5 5" />
+    <circle r="66" fill="url(#amVinyl)" stroke="rgba(255,255,255,0.14)" stroke-width="1.4" />
+    <circle r="56" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+    <circle r="46" fill="none" stroke="rgba(0,210,255,0.18)" stroke-width="1" />
+    <circle r="36" fill="none" stroke="rgba(217,70,239,0.2)" stroke-width="1" />
+    <circle r="26" fill="url(#amLabel)" stroke="rgba(255,255,255,0.3)" stroke-width="1.3" />
+    <g transform="translate(-11, -11) scale(0.85)" fill="#ffffff">
+      <path d="M18 3v12.2a3.5 3.5 0 1 1-2-3.16V6.5L10 8v9.2a3.5 3.5 0 1 1-2-3.16V6.4a1 1 0 0 1 .76-.97l8-2A1 1 0 0 1 18 3z" />
+    </g>
+    <circle r="3" fill="#090d18" opacity="0.6" />
+  </g>
+
+  <!-- Right Title, Spectrum & Track Timeline -->
+  <g transform="translate(232, 88)">
+    <text x="0" y="18" fill="#ffffff" font-family="'M PLUS Rounded 1c', 'Quicksand', -apple-system, sans-serif" font-size="22" font-weight="800">
+      AI 作曲 · 原创主题专辑
+    </text>
+    <text x="0" y="39" fill="#94a3b8" font-family="'Quicksand', -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="0.6">
+      Original AI Music Albums
+    </text>
+
+    <!-- Stereo Spectrum Bars -->
+    <g transform="translate(0, 56)" fill="url(#amGrad)">
+      <rect x="0" y="26" width="8" height="22" rx="3" opacity="0.72" />
+      <rect x="13" y="14" width="8" height="34" rx="3" opacity="0.88" />
+      <rect x="26" y="4" width="8" height="44" rx="3" />
+      <rect x="39" y="18" width="8" height="30" rx="3" opacity="0.82" />
+      <rect x="52" y="8" width="8" height="40" rx="3" />
+      <rect x="65" y="22" width="8" height="26" rx="3" opacity="0.78" />
+      <rect x="78" y="0" width="8" height="48" rx="3" />
+      <rect x="91" y="12" width="8" height="36" rx="3" opacity="0.9" />
+      <rect x="104" y="20" width="8" height="28" rx="3" opacity="0.8" />
+      <rect x="117" y="6" width="8" height="42" rx="3" />
+      <rect x="130" y="16" width="8" height="32" rx="3" opacity="0.86" />
+      <rect x="143" y="24" width="8" height="24" rx="3" opacity="0.75" />
+      <rect x="156" y="9" width="8" height="39" rx="3" />
+      <rect x="169" y="19" width="8" height="29" rx="3" opacity="0.84" />
+      <rect x="182" y="3" width="8" height="45" rx="3" />
+      <rect x="195" y="15" width="8" height="33" rx="3" opacity="0.88" />
+      <rect x="208" y="22" width="8" height="26" rx="3" opacity="0.78" />
+      <rect x="221" y="11" width="8" height="37" rx="3" opacity="0.92" />
+      <rect x="234" y="20" width="8" height="28" rx="3" opacity="0.8" />
+      <rect x="247" y="7" width="8" height="41" rx="3" />
+      <rect x="260" y="18" width="8" height="30" rx="3" opacity="0.84" />
+      <rect x="273" y="26" width="8" height="22" rx="3" opacity="0.72" />
+      <rect x="286" y="13" width="8" height="35" rx="3" opacity="0.88" />
+      <rect x="299" y="23" width="8" height="25" rx="3" opacity="0.76" />
+    </g>
+
+    <!-- Dual Track Timeline -->
+    <g transform="translate(0, 122)">
+      <rect x="0" y="0" width="316" height="22" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+      <rect x="4" y="4" width="112" height="14" rx="4" fill="rgba(217,70,239,0.28)" stroke="rgba(217,70,239,0.55)" stroke-width="1" />
+      <text x="60" y="14" fill="#fae8ff" font-family="'SF Mono', monospace" font-size="8.5" text-anchor="middle">MELODY &amp; LYRICS</text>
+      <rect x="122" y="4" width="120" height="14" rx="4" fill="rgba(0,210,255,0.22)" stroke="rgba(0,210,255,0.5)" stroke-width="1" />
+      <text x="182" y="14" fill="#e0f2fe" font-family="'SF Mono', monospace" font-size="8.5" text-anchor="middle">ARRANGEMENT</text>
+      <rect x="248" y="4" width="64" height="14" rx="4" fill="rgba(168,85,247,0.26)" stroke="rgba(168,85,247,0.5)" stroke-width="1" />
+      <text x="280" y="14" fill="#f3e8ff" font-family="'SF Mono', monospace" font-size="8.5" text-anchor="middle">MASTER</text>
+
+      <rect x="0" y="30" width="316" height="20" rx="6" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+      <rect x="4" y="34" width="184" height="12" rx="4" fill="url(#amGrad)" opacity="0.65" />
+      <text x="200" y="43.5" fill="#94a3b8" font-family="'SF Mono', monospace" font-size="8.5">MV &amp; VISUAL SYNC</text>
+    </g>
+  </g>
+
+  <!-- Bottom 5 Platform Pills -->
+  <line x1="24" y1="294" x2="576" y2="294" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+  <g transform="translate(46, 305)">
+    <rect x="0" y="0" width="90" height="22" rx="6" fill="rgba(49,194,124,0.14)" stroke="rgba(49,194,124,0.42)" stroke-width="1" />
+    <text x="45" y="14.5" fill="#a7f3d0" font-family="-apple-system, sans-serif" font-size="9.8" font-weight="600" text-anchor="middle">QQ音乐</text>
+
+    <rect x="102" y="0" width="90" height="22" rx="6" fill="rgba(29,185,84,0.14)" stroke="rgba(29,185,84,0.42)" stroke-width="1" />
+    <text x="147" y="14.5" fill="#bbf7d0" font-family="-apple-system, sans-serif" font-size="9.8" font-weight="600" text-anchor="middle">Spotify</text>
+
+    <rect x="204" y="0" width="76" height="22" rx="6" fill="rgba(254,44,85,0.14)" stroke="rgba(254,44,85,0.42)" stroke-width="1" />
+    <text x="242" y="14.5" fill="#fecdd3" font-family="-apple-system, sans-serif" font-size="9.8" font-weight="600" text-anchor="middle">抖音</text>
+
+    <rect x="292" y="0" width="114" height="22" rx="6" fill="rgba(230,0,38,0.14)" stroke="rgba(230,0,38,0.42)" stroke-width="1" />
+    <text x="349" y="14.5" fill="#fecaca" font-family="-apple-system, sans-serif" font-size="9.8" font-weight="600" text-anchor="middle">网易云音乐</text>
+
+    <rect x="418" y="0" width="90" height="22" rx="6" fill="rgba(9,206,246,0.14)" stroke="rgba(9,206,246,0.42)" stroke-width="1" />
+    <text x="463" y="14.5" fill="#bae6fd" font-family="-apple-system, sans-serif" font-size="9.8" font-weight="600" text-anchor="middle">KKBOX</text>
+  </g>
+</svg>

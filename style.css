@@ -845,12 +845,6 @@ h1, h2, h3, h4, h5, h6 {
     flex-shrink: 0;
 }
 
-@media (min-width: 993px) {
-    .project-card.featured-full {
-        grid-column: span 2;
-    }
-}
-
 /* ==========================================================================
    7. Podcast Section
    ========================================================================== */
@@ -964,40 +958,6 @@ h1, h2, h3, h4, h5, h6 {
     margin-bottom: 1.25rem;
 }
 
-.podcast-stats {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.85rem;
-    margin-bottom: 1.5rem;
-}
-
-.podcast-stat-item {
-    display: flex;
-    flex-direction: column;
-    padding: 0.65rem 1.1rem;
-    border-radius: 12px;
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid var(--card-border);
-    min-width: 126px;
-}
-
-[data-theme="light"] .podcast-stat-item {
-    background: rgba(15, 23, 42, 0.03);
-}
-
-.podcast-stat-num {
-    font-size: 1.55rem;
-    font-weight: 800;
-    line-height: 1.1;
-}
-
-.podcast-stat-label {
-    font-size: 0.76rem;
-    color: var(--text-secondary);
-    font-weight: 500;
-    margin-top: 0.25rem;
-}
-
 .podcast-desc-text {
     font-size: 1rem;
     color: var(--text-secondary);
@@ -1037,7 +997,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .podcast-platforms-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
     margin-bottom: 1.5rem;
 }
@@ -1066,6 +1026,11 @@ h1, h2, h3, h4, h5, h6 {
 
 [data-theme="light"] .platform-card:hover {
     background: rgba(15, 23, 42, 0.06);
+}
+
+.platform-card.youtube:hover {
+    border-color: #FF0000;
+    box-shadow: 0 4px 15px rgba(255, 0, 0, 0.22);
 }
 
 .platform-card.apple-podcasts:hover {

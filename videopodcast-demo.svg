@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <defs>
+    <linearGradient id="vpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a15" />
+      <stop offset="52%" stop-color="#11162b" />
+      <stop offset="100%" stop-color="#221034" />
+    </linearGradient>
+    <linearGradient id="vpScreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c1e35" />
+      <stop offset="55%" stop-color="#151b3a" />
+      <stop offset="100%" stop-color="#2b123b" />
+    </linearGradient>
+    <linearGradient id="vpWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d2ff" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#f43f5e" />
+    </linearGradient>
+    <pattern id="vpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255,255,255,0.032)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="600" height="360" fill="url(#vpBg)" />
+  <rect width="600" height="360" fill="url(#vpGrid)" />
+
+  <!-- Glows -->
+  <circle cx="160" cy="145" r="130" fill="#00d2ff" opacity="0.14" filter="blur(58px)" />
+  <circle cx="460" cy="185" r="135" fill="#f43f5e" opacity="0.14" filter="blur(60px)" />
+
+  <!-- Outer Frame -->
+  <rect x="24" y="22" width="552" height="316" rx="16" fill="rgba(15,23,42,0.72)" stroke="rgba(255,255,255,0.1)" stroke-width="1.2" />
+
+  <!-- Top Bar -->
+  <path d="M24 38 A16 16 0 0 1 40 22 H560 A16 16 0 0 1 576 38 V58 H24 Z" fill="rgba(255,255,255,0.04)" />
+  <line x1="24" y1="58" x2="576" y2="58" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+  <circle cx="46" cy="40" r="5" fill="#f43f5e" opacity="0.85" />
+  <circle cx="64" cy="40" r="5" fill="#f59e0b" opacity="0.85" />
+  <circle cx="82" cy="40" r="5" fill="#22c55e" opacity="0.85" />
+  <text x="104" y="44" fill="#cbd5e1" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="11.2" font-weight="600">
+    Tony's Lab // Audio &amp; Video Podcast Studio
+  </text>
+
+  <!-- VIDEO SYNC Pill -->
+  <rect x="466" y="29" width="92" height="22" rx="11" fill="rgba(244,63,94,0.15)" stroke="rgba(244,63,94,0.48)" stroke-width="1" />
+  <circle cx="480" cy="40" r="3.5" fill="#f43f5e" />
+  <text x="490" y="44" fill="#fda4af" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="9.5" font-weight="700">
+    VIDEO SYNC
+  </text>
+
+  <!-- Main 16:9 Video Podcast Preview Frame -->
+  <g transform="translate(48, 76)">
+    <rect width="504" height="202" rx="14" fill="url(#vpScreen)" stroke="rgba(255,255,255,0.14)" stroke-width="1.2" />
+
+    <!-- Top Inside Badges -->
+    <rect x="18" y="16" width="128" height="22" rx="6" fill="rgba(0,0,0,0.45)" stroke="rgba(0,210,255,0.4)" stroke-width="1" />
+    <text x="82" y="30.5" fill="#7dd3fc" font-family="'SF Mono', Menlo, monospace" font-size="9.5" font-weight="700" text-anchor="middle">
+      1080p / Dual-Track
+    </text>
+
+    <rect x="380" y="16" width="106" height="22" rx="6" fill="rgba(255,0,0,0.2)" stroke="rgba(255,68,68,0.5)" stroke-width="1" />
+    <circle cx="394" cy="27" r="3.5" fill="#ef4444" />
+    <text x="404" y="30.5" fill="#fecaca" font-family="'SF Mono', Menlo, monospace" font-size="9.2" font-weight="700">
+      VIDEO + AUDIO
+    </text>
+
+    <!-- Center Play Button -->
+    <circle cx="96" cy="108" r="36" fill="rgba(255,255,255,0.08)" stroke="url(#vpWave)" stroke-width="2" />
+    <circle cx="96" cy="108" r="26" fill="rgba(7,10,21,0.68)" />
+    <polygon points="89,96 110,108 89,120" fill="#ffffff" />
+
+    <!-- Title & Subtitle -->
+    <text x="156" y="92" fill="#ffffff" font-family="'M PLUS Rounded 1c', 'Quicksand', -apple-system, sans-serif" font-size="24" font-weight="800">
+      Tony的跨界笔记
+    </text>
+    <text x="156" y="114" fill="#cbd5e1" font-family="'Quicksand', -apple-system, sans-serif" font-size="12.5" font-weight="600">
+      Tony's Lab · Video Podcast &amp; Audio
+    </text>
+
+    <!-- Crisp Waveform Bars -->
+    <g transform="translate(156, 128)" fill="url(#vpWave)">
+      <rect x="0" y="14" width="5" height="12" rx="2.5" opacity="0.7" />
+      <rect x="11" y="6" width="5" height="28" rx="2.5" />
+      <rect x="22" y="11" width="5" height="18" rx="2.5" opacity="0.85" />
+      <rect x="33" y="2" width="5" height="36" rx="2.5" />
+      <rect x="44" y="8" width="5" height="24" rx="2.5" />
+      <rect x="55" y="15" width="5" height="10" rx="2.5" opacity="0.7" />
+      <rect x="66" y="4" width="5" height="32" rx="2.5" />
+      <rect x="77" y="10" width="5" height="20" rx="2.5" />
+      <rect x="88" y="0" width="5" height="40" rx="2.5" />
+      <rect x="99" y="9" width="5" height="22" rx="2.5" />
+      <rect x="110" y="5" width="5" height="30" rx="2.5" />
+      <rect x="121" y="13" width="5" height="14" rx="2.5" opacity="0.8" />
+      <rect x="132" y="7" width="5" height="26" rx="2.5" />
+      <rect x="143" y="12" width="5" height="16" rx="2.5" opacity="0.85" />
+      <rect x="154" y="4" width="5" height="32" rx="2.5" />
+      <rect x="165" y="10" width="5" height="20" rx="2.5" />
+      <rect x="176" y="6" width="5" height="28" rx="2.5" />
+      <rect x="187" y="14" width="5" height="12" rx="2.5" opacity="0.75" />
+      <rect x="198" y="8" width="5" height="24" rx="2.5" />
+      <rect x="209" y="3" width="5" height="34" rx="2.5" />
+      <rect x="220" y="11" width="5" height="18" rx="2.5" opacity="0.85" />
+      <rect x="231" y="6" width="5" height="28" rx="2.5" />
+      <rect x="242" y="13" width="5" height="14" rx="2.5" opacity="0.75" />
+      <rect x="253" y="9" width="5" height="22" rx="2.5" />
+      <rect x="264" y="14" width="5" height="12" rx="2.5" opacity="0.7" />
+      <rect x="275" y="7" width="5" height="26" rx="2.5" />
+      <rect x="286" y="12" width="5" height="16" rx="2.5" opacity="0.8" />
+      <rect x="297" y="15" width="5" height="10" rx="2.5" opacity="0.65" />
+    </g>
+
+    <!-- Bottom Playback Timeline -->
+    <rect x="18" y="182" width="468" height="4" rx="2" fill="rgba(255,255,255,0.12)" />
+    <rect x="18" y="182" width="290" height="4" rx="2" fill="url(#vpWave)" />
+    <circle cx="308" cy="184" r="5" fill="#ffffff" />
+  </g>
+
+  <!-- Bottom Platform Strip -->
+  <line x1="24" y1="294" x2="576" y2="294" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+  <g transform="translate(42, 305)">
+    <rect x="0" y="0" width="110" height="22" rx="6" fill="rgba(255,0,0,0.14)" stroke="rgba(255,68,68,0.42)" stroke-width="1" />
+    <text x="55" y="14.5" fill="#fecaca" font-family="-apple-system, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">
+      YouTube (Video)
+    </text>
+
+    <rect x="118" y="0" width="136" height="22" rx="6" fill="rgba(29,185,84,0.13)" stroke="rgba(29,185,84,0.42)" stroke-width="1" />
+    <text x="186" y="14.5" fill="#bbf7d0" font-family="-apple-system, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">
+      Spotify (Video &amp; Audio)
+    </text>
+
+    <rect x="262" y="0" width="98" height="22" rx="6" fill="rgba(168,85,247,0.14)" stroke="rgba(168,85,247,0.4)" stroke-width="1" />
+    <text x="311" y="14.5" fill="#e9d5ff" font-family="-apple-system, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">
+      Apple Podcasts
+    </text>
+
+    <rect x="368" y="0" width="66" height="22" rx="6" fill="rgba(255,102,0,0.13)" stroke="rgba(255,102,0,0.4)" stroke-width="1" />
+    <text x="401" y="14.5" fill="#fed7aa" font-family="-apple-system, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">
+      小宇宙
+    </text>
+
+    <rect x="442" y="0" width="74" height="22" rx="6" fill="rgba(248,100,66,0.13)" stroke="rgba(248,100,66,0.4)" stroke-width="1" />
+    <text x="479" y="14.5" fill="#fecdd3" font-family="-apple-system, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">
+      喜马拉雅
+    </text>
+  </g>
+</svg>

@@ -30,6 +30,11 @@ This document records architectural decisions, major design iterations, and main
   * **Podcast (`Tony的跨界笔记 / Tony's Lab`)**: Added milestone metrics (`22` full episodes, `3` minisodes, `4` platforms) while preserving the evergreen policy (no hard-coded episode list).
   * **Music Section (`#music`)**: Added dedicated Suno AI original album release section with custom `music-cover.svg` and 5 platform cards (`QQ音乐`, `Spotify`, `抖音`, `网易云音乐`, `KKBOX`); links currently point to official platform homepages pending verified artist/album deep URLs.
   * **Nav & Light Mode**: Added `#music` nav link (`6` items, `white-space: nowrap`, tightened responsive gap) and `[data-theme="light"]` subtle backgrounds for `.platform-card` and `.podcast-stat-item`.
+* **2026-12-31 Copy Refinement & Uniform 4×2 Card Grid**:
+  * **Tone & Accuracy**: Rewrote Hero and About copy in a more cultured, composed executive register; corrected phrasing to accurately reflect 30+ years as a senior executive in multinational enterprises (not running an entire corporation).
+  * **Evergreen Podcast & Video Podcast**: Removed hardcoded episode counts (`22` / `3 Minisode`) and `.podcast-stats`; upgraded `#podcast` to Audio & Video Podcast with **YouTube** added alongside **Spotify** (5 platforms in a 3+2 grid).
+  * **Tools & Music Alignment**: Removed `Claude Code`, `Open Claw` scraper, `Hermes`, and `Suno` mentions; standardized music branding to `AI 作曲` / `Original AI Music`; highlighted `Muse` (deep mastery), `ChatGPT Dots`, and `Gemini` alongside `Codex`, `Antigravity`, and `Grok Bot`.
+  * **Uniform 4×2 Projects Grid**: Removed GrokBot `featured-full` span so all 8 project cards share identical 2-column small-card dimensions (`dashboard-demo.gif`, `grokbot-demo.gif`, `agents-muse-dots-demo.svg`, `wiki-demo-v4.gif`, `vps-pipeline-demo.svg`, `aistudio-visual-demo.svg`, `videopodcast-demo.svg`, `ai-music-demo.svg`).
 
 ---
 

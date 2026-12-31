@@ -52,7 +52,7 @@
     <rect width="222" height="28" rx="14" fill="rgba(217, 70, 239, 0.14)" stroke="rgba(217, 70, 239, 0.45)" stroke-width="1" />
     <circle cx="14" cy="14" r="4" fill="#d946ef" />
     <text x="26" y="18" fill="#fae8ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1">
-      SUNO AI · ORIGINAL ALBUMS
+      AI MUSIC · ORIGINAL ALBUMS
     </text>
   </g>
 
@@ -91,13 +91,13 @@
   <!-- Main Titles -->
   <g transform="translate(42, 326)">
     <text x="0" y="0" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">
-      AI 词曲创作 ✕ 原创主题专辑
+      AI 作曲编创 ✕ 原创主题专辑
     </text>
     <text x="0" y="50" fill="#ffffff" font-family="'M PLUS Rounded 1c', 'Quicksand', -apple-system, sans-serif" font-size="38" font-weight="800" letter-spacing="0.5">
       Tony Fu <tspan fill="url(#musicAccent)">AI 原创音乐</tspan>
     </text>
-    <text x="0" y="82" fill="#94a3b8" font-family="'Quicksand', -apple-system, sans-serif" font-size="15" font-weight="700" letter-spacing="2.8">
-      SUNO AI · DIGITAL RELEASES
+    <text x="0" y="82" fill="#94a3b8" font-family="'Quicksand', -apple-system, sans-serif" font-size="14.5" font-weight="700" letter-spacing="2.2">
+      AI COMPOSITION · DIGITAL RELEASES
     </text>
   </g>
 
