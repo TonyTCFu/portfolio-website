@@ -1073,6 +1073,11 @@ h1, h2, h3, h4, h5, h6 {
     box-shadow: 0 4px 15px rgba(9, 206, 246, 0.22);
 }
 
+.platform-card.youtube-music:hover {
+    border-color: #FF0000;
+    box-shadow: 0 4px 15px rgba(255, 0, 0, 0.22);
+}
+
 .music-section {
     position: relative;
 }
