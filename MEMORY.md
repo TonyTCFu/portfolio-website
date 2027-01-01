@@ -38,6 +38,8 @@ This document records architectural decisions, major design iterations, and main
   * **Full Bilingual Parity**: Completed Chinese-English parity across all Hero highlight pills, toolkit skill tags, project tags, Podcast/Music badges, taglines, focus chips, platform subtitles, and search tips.
 * **2027-01-01 Single Podcast Hub Link**:
   * Replaced the 5 individual platform cards and search tip inside `#podcast` with a single unified bilingual hub card (`.podcast-hub-card`) linking to `https://tonyfupodcast.cloud.run` (`target="_blank" rel="noopener noreferrer"`). Music section (`#music`) platform links remain unchanged.
+* **2027-01-01 Branding, Favicon & Wording Polish**:
+  * Removed `.hero-badge` line above the Hero `<h1>`; standardized `外商` → `国际跨国企业` across Hero, About, Timeline, and meta tags; updated document `<title>`, OG, and Twitter link preview title to `Tony Fu | Official Website`; configured `logo-v3.png` as favicon, `apple-touch-icon`, and OG/Twitter share image (`https://futienchun.com/logo-v3.png`).
 
 ---
 
