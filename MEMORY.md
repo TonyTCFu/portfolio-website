@@ -36,6 +36,8 @@ This document records architectural decisions, major design iterations, and main
   * **Tools & Music Alignment**: Removed `Claude Code`, `Open Claw` scraper, `Hermes`, and `Suno` mentions; standardized music branding to `AI 作曲` / `Original AI Music`; highlighted `Muse` (deep mastery), `ChatGPT Dots`, and `Gemini` alongside `Codex`, `Antigravity`, and `Grok Bot`.
   * **Uniform 4×2 Projects Grid**: Removed GrokBot `featured-full` span so all 8 project cards share identical 2-column small-card dimensions (`dashboard-demo.gif`, `grokbot-demo.gif`, `agents-muse-dots-demo.svg`, `wiki-demo-v4.gif`, `vps-pipeline-demo.svg`, `aistudio-visual-demo.svg`, `videopodcast-demo.svg`, `ai-music-demo.svg`).
   * **Full Bilingual Parity**: Completed Chinese-English parity across all Hero highlight pills, toolkit skill tags, project tags, Podcast/Music badges, taglines, focus chips, platform subtitles, and search tips.
+* **2027-01-01 Single Podcast Hub Link**:
+  * Replaced the 5 individual platform cards and search tip inside `#podcast` with a single unified bilingual hub card (`.podcast-hub-card`) linking to `https://tonyfupodcast.cloud.run` (`target="_blank" rel="noopener noreferrer"`). Music section (`#music`) platform links remain unchanged.
 
 ---
 
