@@ -40,6 +40,9 @@ This document records architectural decisions, major design iterations, and main
   * Replaced the 5 individual platform cards and search tip inside `#podcast` with a single unified bilingual hub card (`.podcast-hub-card`) linking to `https://tonyfupodcast.cloud.run` (`target="_blank" rel="noopener noreferrer"`). Music section (`#music`) platform links remain unchanged.
 * **2027-01-01 Branding, Favicon & Wording Polish**:
   * Removed `.hero-badge` line above the Hero `<h1>`; standardized `外商` → `国际跨国企业` across Hero, About, Timeline, and meta tags; updated document `<title>`, OG, and Twitter link preview title to `Tony Fu | Official Website`; configured `logo-v3.png` as favicon, `apple-touch-icon`, and OG/Twitter share image (`https://futienchun.com/logo-v3.png`).
+* **2027-01-01 Wiki Animation Fix & 3×2 Projects Deduplication**:
+  * Replaced overflowing `wiki-demo-v4.gif` with 2× supersampled, strictly truncated `wiki-demo-v5.gif` (`800×480`, vector folder triangles, zero overflow/collision).
+  * Removed the redundant Podcast and AI Music cards from `#projects`, keeping a balanced 6-card (`3×2`) grid since `#podcast` and `#music` are dedicated full-width sections below.
 
 ---
 
