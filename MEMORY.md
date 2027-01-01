@@ -45,6 +45,7 @@ This document records architectural decisions, major design iterations, and main
   * Removed the redundant Podcast and AI Music cards from `#projects`, keeping a balanced 6-card (`3×2`) grid since `#podcast` and `#music` are dedicated full-width sections below.
 * **2027-01-01 Music Platform Artist Search Deep Links**:
   * Upgraded all 5 `#music` platform links to official pre-filled search URLs for artist **「托你福」** (`%E6%89%98%E4%BD%A0%E7%A6%8F`; NetEase locked to `type=100` artist search). Ready to swap in direct artist profile URLs once shared from each app.
+  * Added 6 bilingual featured original track pills inside `#music`: `《晚风》`, `《午夜旅店》`, `《末班列车》`, `《在世界中央》`, `《初见》`, and `《有妳在一起》` (`妳` preserved).
 
 ---
 

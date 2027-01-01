@@ -1100,6 +1100,55 @@ h1, h2, h3, h4, h5, h6 {
     margin-bottom: 1.5rem;
 }
 
+.music-tracks-block {
+    margin-bottom: 1.75rem;
+}
+
+.music-tracks-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.75rem;
+}
+
+.music-tracks-heading svg {
+    color: var(--secondary-color);
+    flex-shrink: 0;
+}
+
+.music-tracks-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+
+.music-track-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.42rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    background: rgba(217, 70, 239, 0.08);
+    border: 1px solid rgba(217, 70, 239, 0.28);
+    transition: transform var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+[data-theme="light"] .music-track-pill {
+    background: rgba(192, 38, 211, 0.06);
+    border-color: rgba(192, 38, 211, 0.26);
+}
+
+.music-track-pill:hover {
+    transform: translateY(-1px);
+    border-color: var(--secondary-color);
+    background: rgba(217, 70, 239, 0.14);
+}
+
 .platform-icon {
     width: 28px;
     height: 28px;
