@@ -43,6 +43,8 @@ This document records architectural decisions, major design iterations, and main
 * **2027-01-01 Wiki Animation Fix & 3×2 Projects Deduplication**:
   * Replaced overflowing `wiki-demo-v4.gif` with 2× supersampled, strictly truncated `wiki-demo-v5.gif` (`800×480`, vector folder triangles, zero overflow/collision).
   * Removed the redundant Podcast and AI Music cards from `#projects`, keeping a balanced 6-card (`3×2`) grid since `#podcast` and `#music` are dedicated full-width sections below.
+* **2027-01-01 Music Platform Artist Search Deep Links**:
+  * Upgraded all 5 `#music` platform links to official pre-filled search URLs for artist **「托你福」** (`%E6%89%98%E4%BD%A0%E7%A6%8F`; NetEase locked to `type=100` artist search). Ready to swap in direct artist profile URLs once shared from each app.
 
 ---
 
