@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 05:14:56",
+  "last_updated": "2027-01-01 03:02:47",
   "available_funds": [
     "ARKK",
     "ARKG",
@@ -15,7 +15,7 @@
     "ARKK": {
       "name": "ARK Innovation ETF",
       "date": "2026-12-31",
-      "aum": 5138016664.500001,
+      "aum": 5138016664.570001,
       "holdings_count": 40,
       "trades_count": {
         "buys": 0,
@@ -30,8 +30,8 @@
           "shares_prev": 1654982,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 643120304.76,
-          "value_diff": 7210021.080000043,
+          "value": 643120304.8,
+          "value_diff": 7210021.120000005,
           "weight": 11.71,
           "weight_prev": 11.49,
           "weight_diff": 0.22,
@@ -98,7 +98,7 @@
               "date": "2026-12-31",
               "shares": 1659494,
               "weight": 11.71,
-              "value": 643120304.76
+              "value": 643120304.8
             }
           ]
         },
@@ -267,8 +267,8 @@
           "shares_prev": 1562219,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 240250884.23,
-          "value_diff": 5386879.769999981,
+          "value": 240250884.2,
+          "value_diff": 5386879.73999998,
           "weight": 4.38,
           "weight_prev": 4.24,
           "weight_diff": 0.14,
@@ -335,7 +335,7 @@
               "date": "2026-12-31",
               "shares": 1566479,
               "weight": 4.38,
-              "value": 240250884.23
+              "value": 240250884.2
             }
           ]
         },
@@ -583,8 +583,8 @@
           "shares_prev": 778063,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 166116564.36,
-          "value_diff": 3867086.9700000286,
+          "value": 166116564.4,
+          "value_diff": 3867087.0100000203,
           "weight": 3.03,
           "weight_prev": 2.93,
           "weight_diff": 0.1,
@@ -651,7 +651,7 @@
               "date": "2026-12-31",
               "shares": 780183,
               "weight": 3.03,
-              "value": 166116564.36
+              "value": 166116564.4
             }
           ]
         },
@@ -662,8 +662,8 @@
           "shares_prev": 942499,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 166388496.02,
-          "value_diff": -697726.6999999881,
+          "value": 166388496.0,
+          "value_diff": -697726.7199999988,
           "weight": 3.03,
           "weight_prev": 3.02,
           "weight_diff": 0.01,
@@ -730,7 +730,7 @@
               "date": "2026-12-31",
               "shares": 945067,
               "weight": 3.03,
-              "value": 166388496.02
+              "value": 166388496.0
             }
           ]
         },
@@ -741,8 +741,8 @@
           "shares_prev": 2216916,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 159920030.16,
-          "value_diff": -1227593.8799999952,
+          "value": 159920030.2,
+          "value_diff": -1227593.8400000036,
           "weight": 2.91,
           "weight_prev": 2.91,
           "weight_diff": 0.0,
@@ -809,7 +809,7 @@
               "date": "2026-12-31",
               "shares": 2222964,
               "weight": 2.91,
-              "value": 159920030.16
+              "value": 159920030.2
             }
           ]
         },
@@ -820,8 +820,8 @@
           "shares_prev": 2756818,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 148776671.16,
-          "value_diff": -6873273.120000005,
+          "value": 148776671.2,
+          "value_diff": -6873273.080000013,
           "weight": 2.71,
           "weight_prev": 2.81,
           "weight_diff": -0.1,
@@ -888,7 +888,7 @@
               "date": "2026-12-31",
               "shares": 2764338,
               "weight": 2.71,
-              "value": 148776671.16
+              "value": 148776671.2
             }
           ]
         },
@@ -899,8 +899,8 @@
           "shares_prev": 1280132,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 146564188.32,
-          "value_diff": -5720314.400000006,
+          "value": 146564188.3,
+          "value_diff": -5720314.419999987,
           "weight": 2.67,
           "weight_prev": 2.75,
           "weight_diff": -0.08,
@@ -967,7 +967,7 @@
               "date": "2026-12-31",
               "shares": 1283624,
               "weight": 2.67,
-              "value": 146564188.32
+              "value": 146564188.3
             }
           ]
         },
@@ -978,8 +978,8 @@
           "shares_prev": 297597,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 141160485.25,
-          "value_diff": -778403.900000006,
+          "value": 141160485.3,
+          "value_diff": -778403.849999994,
           "weight": 2.57,
           "weight_prev": 2.56,
           "weight_diff": 0.01,
@@ -1046,7 +1046,7 @@
               "date": "2026-12-31",
               "shares": 298405,
               "weight": 2.57,
-              "value": 141160485.25
+              "value": 141160485.3
             }
           ]
         },
@@ -1057,8 +1057,8 @@
           "shares_prev": 1899849,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 138095552.21,
-          "value_diff": 90520.84999999404,
+          "value": 138095552.2,
+          "value_diff": 90520.83999997377,
           "weight": 2.52,
           "weight_prev": 2.49,
           "weight_diff": 0.03,
@@ -1125,7 +1125,7 @@
               "date": "2026-12-31",
               "shares": 1905029,
               "weight": 2.52,
-              "value": 138095552.21
+              "value": 138095552.2
             }
           ]
         },
@@ -1136,8 +1136,8 @@
           "shares_prev": 1963683,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 138384060.92,
-          "value_diff": -3138572.8900000155,
+          "value": 138384060.9,
+          "value_diff": -3138572.9099999964,
           "weight": 2.52,
           "weight_prev": 2.56,
           "weight_diff": -0.04,
@@ -1204,7 +1204,7 @@
               "date": "2026-12-31",
               "shares": 1969039,
               "weight": 2.52,
-              "value": 138384060.92
+              "value": 138384060.9
             }
           ]
         },
@@ -1294,8 +1294,8 @@
           "shares_prev": 462922,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 126183234.88,
-          "value_diff": -652763.900000006,
+          "value": 126183234.9,
+          "value_diff": -652763.8799999952,
           "weight": 2.3,
           "weight_prev": 2.29,
           "weight_diff": 0.01,
@@ -1362,7 +1362,7 @@
               "date": "2026-12-31",
               "shares": 464182,
               "weight": 2.3,
-              "value": 126183234.88
+              "value": 126183234.9
             }
           ]
         },
@@ -1373,8 +1373,8 @@
           "shares_prev": 11658548,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 110707671.32,
-          "value_diff": -1913902.3600000143,
+          "value": 110707671.3,
+          "value_diff": -1913902.3800000101,
           "weight": 2.02,
           "weight_prev": 2.03,
           "weight_diff": -0.01,
@@ -1441,7 +1441,7 @@
               "date": "2026-12-31",
               "shares": 11690356,
               "weight": 2.02,
-              "value": 110707671.32
+              "value": 110707671.3
             }
           ]
         },
@@ -1452,8 +1452,8 @@
           "shares_prev": 156862,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 110916514.34,
-          "value_diff": -2348830.0,
+          "value": 110916514.3,
+          "value_diff": -2348830.0400000066,
           "weight": 2.02,
           "weight_prev": 2.05,
           "weight_diff": -0.03,
@@ -1520,7 +1520,7 @@
               "date": "2026-12-31",
               "shares": 157286,
               "weight": 2.02,
-              "value": 110916514.34
+              "value": 110916514.3
             }
           ]
         },
@@ -3244,10 +3244,10 @@
             "sector": "Robotaxi / 自動駕駛",
             "weight": 11.71,
             "shares": 1659494,
-            "value": 643120304.76,
+            "value": 643120304.8,
             "shares_diff_8w": -264816,
             "shares_diff_pct_8w": -13.76,
-            "value_diff_8w": -132953918.24000001,
+            "value_diff_8w": -132953918.20000005,
             "action": "逢低堅決增持",
             "forecast": "持續增持 (Overweight)",
             "forecast_type": "BULL",
@@ -3292,7 +3292,7 @@
             "sector": "前沿破壞式創新",
             "weight": 4.38,
             "shares": 1566479,
-            "value": 240250884.23,
+            "value": 240250884.2,
             "shares_diff_8w": 0,
             "shares_diff_pct_8w": 0.0,
             "value_diff_8w": 0.0,
@@ -3356,10 +3356,10 @@
             "sector": "企業級 AI / AIP平台",
             "weight": 3.03,
             "shares": 780183,
-            "value": 166116564.36,
+            "value": 166116564.4,
             "shares_diff_8w": -188621,
             "shares_diff_pct_8w": -19.47,
-            "value_diff_8w": -24175917.319999993,
+            "value_diff_8w": -24175917.28,
             "action": "高位密集獲利了結",
             "forecast": "逢高減持 (Trim)",
             "forecast_type": "BEAR",
@@ -3372,10 +3372,10 @@
             "sector": "電商基建 / AI商戶",
             "weight": 3.03,
             "shares": 945067,
-            "value": 166388496.02,
+            "value": 166388496.0,
             "shares_diff_8w": -404803,
             "shares_diff_pct_8w": -29.99,
-            "value_diff_8w": -58891308.28,
+            "value_diff_8w": -58891308.30000001,
             "action": "逢高持續止盈",
             "forecast": "持續減持 (Trim)",
             "forecast_type": "BEAR",
@@ -3388,10 +3388,10 @@
             "sector": "前沿破壞式創新",
             "weight": 2.91,
             "shares": 2222964,
-            "value": 159920030.16,
+            "value": 159920030.2,
             "shares_diff_8w": -224730,
             "shares_diff_pct_8w": -9.18,
-            "value_diff_8w": -39689415.53999999,
+            "value_diff_8w": -39689415.5,
             "action": "減持調倉",
             "forecast": "減持 (Trim)",
             "forecast_type": "BEAR",
@@ -3454,7 +3454,7 @@
         },
         {
           "date": "2026-12-31",
-          "aum": 5138016664.500001
+          "aum": 5138016664.570001
         }
       ],
       "daily_analysis": {
@@ -3552,10 +3552,10 @@
             "weight_diff": -0.06
           },
           {
-            "sector": "基因編輯與細胞治療",
-            "weight_today": 6.25,
-            "weight_prev": 6.3,
-            "weight_diff": -0.05
+            "sector": "基因技術與癌症診斷",
+            "weight_today": 5.37,
+            "weight_prev": 5.32,
+            "weight_diff": 0.05
           }
         ],
         "narrative": "今日板塊權重保持相對穩定，無劇烈板塊輪動。 "
@@ -3564,7 +3564,7 @@
     "ARKG": {
       "name": "ARK Genomic Revolution ETF",
       "date": "2026-12-31",
-      "aum": 1737500645.9999998,
+      "aum": 1737500646.05,
       "holdings_count": 34,
       "trades_count": {
         "buys": 0,
@@ -3658,8 +3658,8 @@
           "shares_prev": 2373721,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 153305920.25,
-          "value_diff": -606149.3899999857,
+          "value": 153305920.3,
+          "value_diff": -606149.3399999738,
           "weight": 8.8,
           "weight_prev": 8.67,
           "weight_diff": 0.13,
@@ -3726,7 +3726,7 @@
               "date": "2026-12-31",
               "shares": 2367659,
               "weight": 8.8,
-              "value": 153305920.25
+              "value": 153305920.3
             }
           ]
         },
@@ -6384,10 +6384,10 @@
             "sector": "AI 精準腫瘤醫療",
             "weight": 8.8,
             "shares": 2367659,
-            "value": 153305920.25,
+            "value": 153305920.3,
             "shares_diff_8w": -210524,
             "shares_diff_pct_8w": -8.17,
-            "value_diff_8w": -47379844.47,
+            "value_diff_8w": -47379844.41999999,
             "action": "高確信度持有",
             "forecast": "逢低增持 (Buy Dips)",
             "forecast_type": "BULL",
@@ -6578,7 +6578,7 @@
         },
         {
           "date": "2026-12-31",
-          "aum": 1737500645.9999998
+          "aum": 1737500646.05
         }
       ],
       "daily_analysis": {
@@ -15620,9 +15620,9 @@
             "weight_diff": -0.29
           },
           {
-            "sector": "數字資產交易",
-            "weight_today": 5.67,
-            "weight_prev": 5.94,
+            "sector": "AI 數據決策平台",
+            "weight_today": 4.53,
+            "weight_prev": 4.8,
             "weight_diff": -0.27
           }
         ],
@@ -23169,7 +23169,7 @@
     "NVIDIA": {
       "name": "NVIDIA Venture Portfolio",
       "date": "2026-12-31",
-      "aum": 837854202.8599999,
+      "aum": 837854203.02,
       "holdings_count": 5,
       "trades_count": {
         "buys": 0,
@@ -23184,8 +23184,8 @@
           "shares_prev": 7765995,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 502848176.25,
-          "value_diff": -698939.5500000119,
+          "value": 502848176.41,
+          "value_diff": -698939.3899999857,
           "weight": 60.02,
           "weight_prev": 60.31,
           "weight_diff": -0.29,
@@ -23252,7 +23252,7 @@
               "date": "2026-12-31",
               "shares": 7765995,
               "weight": 60.02,
-              "value": 502848176.25
+              "value": 502848176.41
             }
           ]
         },
@@ -23595,10 +23595,10 @@
             "sector": "AI 精準腫瘤醫療",
             "weight": 60.02,
             "shares": 7765995,
-            "value": 502848176.25,
+            "value": 502848176.41,
             "shares_diff_8w": 0,
             "shares_diff_pct_8w": 0.0,
-            "value_diff_8w": -101656874.54999995,
+            "value_diff_8w": -101656874.38999993,
             "action": "高確信度持有",
             "forecast": "逢低增持 (Buy Dips)",
             "forecast_type": "BULL",
@@ -23725,7 +23725,7 @@
         },
         {
           "date": "2026-12-31",
-          "aum": 837854202.86
+          "aum": 837854203.02
         }
       ],
       "daily_analysis": {
@@ -23793,7 +23793,7 @@
     "IDNA": {
       "name": "iShares Genomics Immunology & Healthcare ETF",
       "date": "2026-12-31",
-      "aum": 394449271.89000005,
+      "aum": 394449271.91,
       "holdings_count": 9,
       "trades_count": {
         "buys": 0,
@@ -23966,8 +23966,8 @@
           "shares_prev": 1100000,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 71225000.0,
-          "value_diff": -99000.0,
+          "value": 71225000.02,
+          "value_diff": -98999.98000000417,
           "weight": 18.06,
           "weight_prev": 18.05,
           "weight_diff": 0.01,
@@ -24034,7 +24034,7 @@
               "date": "2026-12-31",
               "shares": 1100000,
               "weight": 18.06,
-              "value": 71225000.0
+              "value": 71225000.02
             }
           ]
         },
@@ -24567,10 +24567,10 @@
             "sector": "AI 精準腫瘤醫療",
             "weight": 18.06,
             "shares": 1100000,
-            "value": 71225000.0,
+            "value": 71225000.02,
             "shares_diff_8w": 0,
             "shares_diff_pct_8w": 0.0,
-            "value_diff_8w": -14399000.0,
+            "value_diff_8w": -14398999.980000004,
             "action": "高確信度持有",
             "forecast": "逢低增持 (Buy Dips)",
             "forecast_type": "BULL",
@@ -24729,7 +24729,7 @@
         },
         {
           "date": "2026-12-31",
-          "aum": 394449271.89
+          "aum": 394449271.90999997
         }
       ],
       "daily_analysis": {
@@ -24827,7 +24827,7 @@
     "VHT": {
       "name": "Vanguard Health Care ETF",
       "date": "2026-12-31",
-      "aum": 2751677657.1099997,
+      "aum": 2751677657.1299996,
       "holdings_count": 7,
       "trades_count": {
         "buys": 0,
@@ -25237,8 +25237,8 @@
           "shares_prev": 800000,
           "shares_diff": 0,
           "shares_diff_pct": 0.0,
-          "value": 51800000.0,
-          "value_diff": -72000.0,
+          "value": 51800000.02,
+          "value_diff": -71999.97999999672,
           "weight": 1.88,
           "weight_prev": 1.89,
           "weight_diff": -0.01,
@@ -25305,7 +25305,7 @@
               "date": "2026-12-31",
               "shares": 800000,
               "weight": 1.88,
-              "value": 51800000.0
+              "value": 51800000.02
             }
           ]
         },
@@ -25491,10 +25491,10 @@
             "sector": "AI 精準腫瘤醫療",
             "weight": 1.88,
             "shares": 800000,
-            "value": 51800000.0,
+            "value": 51800000.02,
             "shares_diff_8w": 0,
             "shares_diff_pct_8w": 0.0,
-            "value_diff_8w": -10472000.0,
+            "value_diff_8w": -10471999.979999997,
             "action": "高確信度持有",
             "forecast": "逢低增持 (Buy Dips)",
             "forecast_type": "BULL",
@@ -25573,7 +25573,7 @@
         },
         {
           "date": "2026-12-31",
-          "aum": 2751677657.1099997
+          "aum": 2751677657.13
         }
       ],
       "daily_analysis": {
@@ -25687,7 +25687,7 @@
         }
       },
       "consensus_score": 4,
-      "total_value": 1074056294.5,
+      "total_value": 1074056294.75,
       "collective_action": "持續加碼 (Accumulating)",
       "description": "提供 AI 驅動的精密醫療與基因組學臨床數據分析。NVIDIA 與木頭姐共同重倉，BlackRock/Vanguard 在其上市後快速納入主題指數配置。"
     },
@@ -25822,7 +25822,7 @@
         }
       },
       "consensus_score": 2,
-      "total_value": 1017796564.36,
+      "total_value": 1017796564.4,
       "collective_action": "強力買入 (Buying Streak)",
       "description": "雖然不屬於純醫療股，但其 AI 平台（AIP）目前已被克利夫蘭診所等數十家全美顶级醫院採購，用於優化醫療資源配置與病患流動分析。ARK 在 ARKK 中持續加碼。"
     }
