@@ -44,7 +44,7 @@ This document records architectural decisions, major design iterations, and main
   * Replaced overflowing `wiki-demo-v4.gif` with 2× supersampled, strictly truncated `wiki-demo-v5.gif` (`800×480`, vector folder triangles, zero overflow/collision).
   * Removed the redundant Podcast and AI Music cards from `#projects`, keeping a balanced 6-card (`3×2`) grid since `#podcast` and `#music` are dedicated full-width sections below.
 * **2027-01-01 Music Platform Artist Search Deep Links**:
-  * Upgraded all 6 `#music` platform links (QQ音乐, Spotify, 抖音, 网易云音乐, KKBOX, **YouTube Music**) to official pre-filled search URLs for artist **「托你福」** (`%E6%89%98%E4%BD%A0%E7%A6%8F`; NetEase locked to `type=100` artist search), forming a balanced 3×2 desktop grid. Ready to swap in direct artist profile URLs once shared from each app.
+  * Upgraded 5 `#music` platform links (QQ音乐, Spotify, 网易云音乐, KKBOX, **YouTube Music**; Douyin temporarily removed on 2027-01-02) to official pre-filled search URLs for artist **「托你福」** (`%E6%89%98%E4%BD%A0%E7%A6%8F`; NetEase locked to `type=100` artist search). Ready to swap in direct artist profile URLs once shared from each app.
   * Added 6 bilingual featured original track pills inside `#music`: `《晚风》`, `《午夜旅店》`, `《末班列车》`, `《在世界中央》`, `《初见》`, and `《有妳在一起》` (`妳` preserved).
 
 ---

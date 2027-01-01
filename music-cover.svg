@@ -104,8 +104,8 @@
   <!-- Bottom Platform Bar -->
   <g transform="translate(42, 442)">
     <rect width="416" height="34" rx="8" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255, 255, 255, 0.1)" stroke-width="1" />
-    <text x="14" y="21.2" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" font-weight="500">
-      QQ音乐 · Spotify · YouTube Music · 抖音 · 网易云 · KKBOX
+    <text x="14" y="21.2" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="500">
+      QQ音乐 · Spotify · YouTube Music · 网易云音乐 · KKBOX
     </text>
     <text x="402" y="21.2" fill="#e879f9" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10.2" font-weight="700" text-anchor="end">
       全网专辑上线
