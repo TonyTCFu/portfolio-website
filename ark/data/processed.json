@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 03:02:47",
+  "last_updated": "2027-01-02 02:50:48",
   "available_funds": [
     "ARKK",
     "ARKG",
@@ -15620,9 +15620,9 @@
             "weight_diff": -0.29
           },
           {
-            "sector": "AI 數據決策平台",
-            "weight_today": 4.53,
-            "weight_prev": 4.8,
+            "sector": "數字資產交易",
+            "weight_today": 5.67,
+            "weight_prev": 5.94,
             "weight_diff": -0.27
           }
         ],
@@ -23775,15 +23775,15 @@
             "weight_diff": -0.11
           },
           {
-            "sector": "AI 醫療影像",
-            "weight_today": 0.07,
-            "weight_prev": 0.07,
-            "weight_diff": 0.0
-          },
-          {
             "sector": "AI 語音交互",
             "weight_today": 0.99,
             "weight_prev": 0.99,
+            "weight_diff": 0.0
+          },
+          {
+            "sector": "AI 醫療影像",
+            "weight_today": 0.07,
+            "weight_prev": 0.07,
             "weight_diff": 0.0
           }
         ],
